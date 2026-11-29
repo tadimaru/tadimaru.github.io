@@ -7,6 +7,22 @@
   <language>ja</language>
   <atom:link href="https://tadimaru.com/sharoben-news/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>退職届は取り消せる？ 錯誤と強迫、公務員の退職願の「撤回」判決を例に</title>
+    <link>https://tadimaru.com/sharoben-news/100/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/100/</guid>
+    <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>退職届を出したあとでも、民法の錯誤や強迫に当たる場合は、意思表示（「辞めます」のように、法的な効果を生じさせるための気持ちの表明）を取り消せる場合があります。この記事では、2020年4月1日施行の民法改正で錯誤の効果が「無効」から「取消し」に変わったこと、取消しの効果と期限、そして「撤回」との違いを整理します。撤回については、公務員の退職願を扱った最高裁判決を例にします（民間企業の退職届の判決で…</description>
+  </item>
+  <item>
+    <title>特定社労士の「和解の交渉」は条文でどう書かれている？ 手続の開始から終了までの間</title>
+    <link>https://tadimaru.com/sharoben-news/101/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/101/</guid>
+    <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>社会保険労務士法2条3項2号は、特定社労士の「和解の交渉」を「紛争解決手続の開始から終了に至るまでの間」のものと書いています。この記事は、その条文と関連する条文を整理するものです。扱うのは、特定社労士が代理できる手続、2条3項が挙げる事務、民間紛争解決手続の120万円の線、2条4項、弁護士法72条です。実際の依頼が手続の内か外か、弁護士法との関係はどうかといった当てはめは扱いません。特定社会保険…</description>
+  </item>
+  <item>
     <title>冬の賞与：支給日に在籍していない人には払わなくてよい？ 大和銀行事件</title>
     <link>https://tadimaru.com/sharoben-news/98/</link>
     <guid isPermaLink="true">https://tadimaru.com/sharoben-news/98/</guid>
@@ -229,22 +245,6 @@
     <pubDate>Wed, 11 Nov 2026 22:00:00 GMT</pubDate>
     <category>法改正</category>
     <description>民間企業の障害者の法定雇用率は、2026年（令和8年）7月1日から2.5%から2.7%に引き上げられました。ポイントは2つです。2026年6月1日現在の報告は2.5%で判定し、納付金・調整金は令和8年度分から月ごとに率が分かれます。この記事では、対象になる事業主の範囲とあわせて、法令と厚生労働省の資料で整理します。法定雇用率とは、従業員に占める障害者の割合として、事業主が満たすべき最低の率です。…</description>
-  </item>
-  <item>
-    <title>独学か、予備校か 3年通った筆者の考え：続けやすさと費用</title>
-    <link>https://tadimaru.com/sharoben-news/72/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/72/</guid>
-    <pubDate>Wed, 11 Nov 2026 22:00:00 GMT</pubDate>
-    <category>学習</category>
-    <description>社労士試験の勉強を、独学で進めるか、予備校に通うか。この記事では、予備校に3年間通った筆者の経験から、選んだ理由、よかったこと、いちばんのデメリット、独学の人へ思うことを書きます。どちらが正しいという話ではなく、あくまで筆者の個人的な考えです。予備校を選んだ理由は、身近で合格していた人が予備校に通っていたからです。自然にその道に入りました。いちばんよかったのは、授業が面白いことです。先生にもより…</description>
-  </item>
-  <item>
-    <title>業務改善助成金（令和8年度）：最低賃金の引き上げに使える助成。申請は発効日の前日か11月30日の早い方まで</title>
-    <link>https://tadimaru.com/sharoben-news/69/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/69/</guid>
-    <pubDate>Tue, 10 Nov 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>業務改善助成金は、事業場内最低賃金（事業場で最も低い時間給）を引き上げ、設備投資などを行う中小企業に、費用の一部を助成する制度です。厚生労働省の令和8年度（2026年度）の資料から、申請期限、コースと上限額、手続きの順番を整理します。厚生労働省の交付要領によると、令和8年度の申請は9月1日から始まります。締め切りは、事業場のある都道府県の令和8年度地域別最低賃金の発効日の前日と、11月30日のう…</description>
   </item>
 </channel>
 </rss>
