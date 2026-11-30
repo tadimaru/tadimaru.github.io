@@ -7,6 +7,14 @@
   <language>ja</language>
   <atom:link href="https://tadimaru.com/sharoben-news/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>この時期は模試より、問題文を1問ずつ読める力を 疲れの正体は「法律の文章」</title>
+    <link>https://tadimaru.com/sharoben-news/102/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/102/</guid>
+    <pubDate>Sun, 29 Nov 2026 22:00:00 GMT</pubDate>
+    <category>学習</category>
+    <description>模試や答案練習（本番と同じ形式で解く練習）を、この時期にどう考えればよいのか。この記事では、直前期ではない今の時期に、模試よりも大事だと筆者が考えることを書きます。それは、問題文を1問ずつ読んで、正誤を判断できる状態です。あくまで筆者の個人的な考えです。筆者の感覚では、模試はもう少し先の時期に受けるものです。今は、模試のことをあまり考えなくてよいと思います。社労士試験はマークシートです。記述式の…</description>
+  </item>
+  <item>
     <title>退職届は取り消せる？ 錯誤と強迫、公務員の退職願の「撤回」判決を例に</title>
     <link>https://tadimaru.com/sharoben-news/100/</link>
     <guid isPermaLink="true">https://tadimaru.com/sharoben-news/100/</guid>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 12 Nov 2026 22:00:00 GMT</pubDate>
     <category>人事制度</category>
     <description>従業員が副業・兼業をしているとき、会社は何を確認し、どの順で労働時間を通算し、割増賃金をどの会社が払うのか。厚生労働省「副業・兼業の促進に関するガイドライン」（令和4年7月8日改定版）にもとづいて、人事・労務の担当者向けに整理します。労働基準法第38条第1項は、「労働時間は、事業場を異にする場合においても、労働時間に関する規定の適用については通算する」と定めています。ガイドラインによると、対象は…</description>
-  </item>
-  <item>
-    <title>障害者の法定雇用率は2.7%に（2026年7月から）：対象は37.5人以上、2026年6月1日の報告は2.5%で判定</title>
-    <link>https://tadimaru.com/sharoben-news/71/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/71/</guid>
-    <pubDate>Wed, 11 Nov 2026 22:00:00 GMT</pubDate>
-    <category>法改正</category>
-    <description>民間企業の障害者の法定雇用率は、2026年（令和8年）7月1日から2.5%から2.7%に引き上げられました。ポイントは2つです。2026年6月1日現在の報告は2.5%で判定し、納付金・調整金は令和8年度分から月ごとに率が分かれます。この記事では、対象になる事業主の範囲とあわせて、法令と厚生労働省の資料で整理します。法定雇用率とは、従業員に占める障害者の割合として、事業主が満たすべき最低の率です。…</description>
   </item>
 </channel>
 </rss>
