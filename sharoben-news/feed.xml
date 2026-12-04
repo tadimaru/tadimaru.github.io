@@ -7,6 +7,22 @@
   <language>ja</language>
   <atom:link href="https://tadimaru.com/sharoben-news/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>契約を更新しないとき：雇止めの予告は30日前まで、理由の証明書と「雇止め法理」</title>
+    <link>https://tadimaru.com/sharoben-news/108/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/108/</guid>
+    <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>有期労働契約（期間の定めのある契約）を更新しない「雇止め」で、会社が守る主な決まりは次のとおりです。予告は少なくとも30日前まで、理由の証明書は請求があれば遅滞なく交付、そして労働契約法19条の「雇止め法理」による制限です。「雇止め」とは、期間の満了で契約を更新しないことです。厚生労働省の告示「有期労働契約の締結、更新、雇止め等に関する基準」（平成15年厚生労働省告示第357号。国が定めた基準）…</description>
+  </item>
+  <item>
+    <title>書かずに、声に出して覚えた 筆者がやらなかった勉強法と、応用より基礎を先にする理由</title>
+    <link>https://tadimaru.com/sharoben-news/109/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/109/</guid>
+    <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
+    <category>学習</category>
+    <description>この記事では、筆者がやらなかった勉強法と、その代わりにやっていたこと、そして応用の問題集より基礎を先にしたい理由を書きます。あくまで筆者の個人的な経験と考えで、すべての人に当てはまる話ではありません。先に書いておくと、すべての人に「これはやらないほうがよい」と言えることは、あまりないと思います。手を広げられるなら、広げたほうがよいとも思っています。筆者は、お金を払って予備校に通っていたので、配ら…</description>
+  </item>
+  <item>
     <title>職場のトラブルを「あっせん」で解決する：申請から打切りまで、令和7年度の申請は4,486件</title>
     <link>https://tadimaru.com/sharoben-news/106/</link>
     <guid isPermaLink="true">https://tadimaru.com/sharoben-news/106/</guid>
@@ -229,22 +245,6 @@
     <pubDate>Mon, 16 Nov 2026 22:00:00 GMT</pubDate>
     <category>人事制度</category>
     <description>忘年会の帰り道の事故が労災保険の対象になるかは、まず「忘年会そのものが業務といえるか」で分かれます。条文と通達（法律の運用を示す行政の通知）、労働保険審査会（労災保険の処分への不服を審理する機関）の裁決（審査の結論）から、線引きの考え方を整理します。労働者災害補償保険法第7条第1項は、仕事が原因のけがなどである業務災害と、通勤によるけがなどである通勤災害を分けています。通勤とは、就業に関し、住居…</description>
-  </item>
-  <item>
-    <title>定期健康診断は会社の義務：費用は事業者負担、受診時間の賃金は労使協議で決める</title>
-    <link>https://tadimaru.com/sharoben-news/79/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/79/</guid>
-    <pubDate>Sun, 15 Nov 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>定期健康診断について、会社に義務づけられていること、費用と受診時間の賃金の扱い、パートなど短時間で働く人が対象になる基準を整理します。労働安全衛生法第66条第1項は、事業者に、労働者へ医師による健康診断を行うよう求めています。労働者にも受診の義務があります（同条第5項）。ただし、事業者が指定した医師の健診を受けたくない場合に、ほかの医師による相当する健診を受け、その結果を証明する書面を事業者に提…</description>
-  </item>
-  <item>
-    <title>管理監督者とは：「管理職だから残業代なし」が通る条件</title>
-    <link>https://tadimaru.com/sharoben-news/77/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/77/</guid>
-    <pubDate>Sat, 14 Nov 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>「管理職だから残業代は出ない」が通るのは、労働基準法上の「管理監督者」に当たる場合だけです。この記事では、4つの判断要素、適用される規定、店長の通達を整理します。人事・労務の担当者と受験生向けです。労働基準法第41条は、第4章・第6章・第6章の2で定める労働時間、休憩及び休日に関する規定を、次の労働者には適用しないと定めています。第2号が、事業の種類にかかわらず「監督若しくは管理の地位にある者」…</description>
   </item>
 </channel>
 </rss>
