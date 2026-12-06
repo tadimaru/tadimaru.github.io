@@ -7,6 +7,22 @@
   <language>ja</language>
   <atom:link href="https://tadimaru.com/sharoben-news/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>試用期間中でも、14日を過ぎたら原則として解雇予告が要る　予告手当の平均賃金と試用期間の扱い</title>
+    <link>https://tadimaru.com/sharoben-news/112/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/112/</guid>
+    <pubDate>Sat, 05 Dec 2026 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>「試用期間中なら、解雇予告は要らない」は誤解です。予告が要らないのは試用期間のうち最初の14日までで、14日を超えて引き続き使用すると、原則として解雇予告か、予告をしないときに払う解雇予告手当（以下、予告手当）が必要になります。この記事では、予告手当の元になる平均賃金（賃金の総額を総日数で割った金額。計算は下の節）で、試用期間をどう扱うかを整理します。人事・労務の担当者と社労士受験生向けです。労…</description>
+  </item>
+  <item>
+    <title>懲戒解雇なら退職金はゼロ？ 不支給の条項があっても、全額不支給が認められるとは限らない</title>
+    <link>https://tadimaru.com/sharoben-news/113/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/113/</guid>
+    <pubDate>Sat, 05 Dec 2026 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>懲戒解雇になった社員の退職金は、就業規則に「不支給」と書いてあれば払わなくてよいのでしょうか。この記事では、裁判所の3つの判断（最高裁1件・高裁2件）から、不支給や減額の条項がどこまで効くのかを整理します。懲戒解雇の事案は3件のうち1件で、ほかの2件は退職後の同業他社への就職や競業の場合です。人事・労務の担当者と、社労士試験の受験生に向けた解説です。労働基準法89条は、常時10人以上の労働者を使…</description>
+  </item>
+  <item>
     <title>無期転換ルール：通算5年を超えたら申し込める、2024年4月からは更新のたびに明示</title>
     <link>https://tadimaru.com/sharoben-news/110/</link>
     <guid isPermaLink="true">https://tadimaru.com/sharoben-news/110/</guid>
@@ -229,22 +245,6 @@
     <pubDate>Wed, 18 Nov 2026 22:00:00 GMT</pubDate>
     <category>法改正</category>
     <description>育児休業中の健康保険・厚生年金保険の保険料は、月ごとの保険料なら「月末に育休中」か「同じ月に14日以上」、賞与の保険料なら「1か月超」の育休で免除されます。2022年10月の改正の内容を、冬の賞与を前に整理します。健康保険法第159条第1項と厚生年金保険法第81条の2第1項は、育児休業や、それに準ずる休業（以下まとめて「育休」）をしている被保険者について事業主が申出をしたとき、保険料を徴収しない…</description>
-  </item>
-  <item>
-    <title>2回目・3回目の受験で変えたこと 2年目も予備校に通った筆者の場合</title>
-    <link>https://tadimaru.com/sharoben-news/84/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/84/</guid>
-    <pubDate>Wed, 18 Nov 2026 22:00:00 GMT</pubDate>
-    <category>学習</category>
-    <description>社労士試験を今年受けて、来年また受けるかどうか考えている人に向けた記事です。筆者は2年目も3年目も予備校に通い、授業を一から受け直しました。勉強のしかたをどこまで変えたか、続けるかどうか迷ったかを書きます。あくまで筆者の個人的な経験です。初めて学ぶ1回目と比べると、2回目・3回目は、試験の全体像がある程度つかめている状態です。そのため、基本は法改正の確認とおさらいになるのだと思います。ただ、筆者…</description>
-  </item>
-  <item>
-    <title>解雇予告と解雇予告手当：30日前の予告か、30日分以上の平均賃金か</title>
-    <link>https://tadimaru.com/sharoben-news/82/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/82/</guid>
-    <pubDate>Tue, 17 Nov 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>従業員を解雇するときは、少なくとも30日前に予告するか、30日分以上の平均賃金（解雇予告手当）を払うか、どちらかが原則です。この記事では、組み合わせ方、日数の数え方、平均賃金、予告も手当も要らない場合を整理します。労働基準法第20条第1項は、使用者が労働者を解雇しようとするときは、少なくとも30日前に予告をしなければならないとしています。30日前に予告をしない使用者は、30日分以上の平均賃金（解…</description>
   </item>
 </channel>
 </rss>
