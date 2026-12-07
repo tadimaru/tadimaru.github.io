@@ -7,6 +7,22 @@
   <language>ja</language>
   <atom:link href="https://tadimaru.com/sharoben-news/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>勉強時間は記録しなかった筆者が、紙1枚でつけていたもの 講義の一覧にチェックを付けるだけ</title>
+    <link>https://tadimaru.com/sharoben-news/114/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/114/</guid>
+    <pubDate>Sun, 06 Dec 2026 22:00:00 GMT</pubDate>
+    <category>学習</category>
+    <description>勉強の記録は、つけたほうがよいのか。この記事では、勉強時間を記録していなかった筆者が、唯一やっていた紙1枚の記録と、その理由を書きます。あくまで筆者の個人的な経験と考えです。筆者は、勉強時間の記録をつけていませんでした。ただ、つけたほうがよいとは思います。何時間やったかという記録は、自信につながるからです。まめにできる人は、やるとよいと思います。スマホには、勉強時間を記録できるアプリがたくさんあ…</description>
+  </item>
+  <item>
+    <title>在職老齢年金：2026年4月から基準額は65万円に、働きながらもらう年金のしくみ</title>
+    <link>https://tadimaru.com/sharoben-news/115/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/115/</guid>
+    <pubDate>Sun, 06 Dec 2026 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>働きながら老齢厚生年金を受ける人の年金が減る基準額は、2026年4月から月65万円になっています。この記事では、在職老齢年金のしくみ、計算のしかた、対象になる年金、70歳以上の扱いを、日本年金機構などの資料をもとに整理します。日本年金機構によると、2026年4月から、厚生年金に加入しながら老齢厚生年金を受ける60歳以上の人について、年金が減額（支給停止）になる基準額が、月51万円（令和7年度）か…</description>
+  </item>
+  <item>
     <title>試用期間中でも、14日を過ぎたら原則として解雇予告が要る　予告手当の平均賃金と試用期間の扱い</title>
     <link>https://tadimaru.com/sharoben-news/112/</link>
     <guid isPermaLink="true">https://tadimaru.com/sharoben-news/112/</guid>
@@ -229,22 +245,6 @@
     <pubDate>Thu, 19 Nov 2026 22:00:00 GMT</pubDate>
     <category>法改正</category>
     <description>介護休業と介護休暇の違いを、日数、有期雇用の扱い、時間単位の取得、労使協定での除外の点から整理します。2025年4月施行の改正で会社がすることも確認します。介護休業は、要介護状態にある対象家族を介護するための休業です。育児・介護休業法第11条第2項は、同じ対象家族について、3回まで、通算93日に達するまでと定めています。介護休暇は、要介護状態の対象家族の介護や、通院などの付き添い、介護サービスに…</description>
-  </item>
-  <item>
-    <title>年末年始の窓口：国の行政機関は法律で12月29日〜1月3日が休み、年金事務所とe-Govは各機関の案内で確かめる</title>
-    <link>https://tadimaru.com/sharoben-news/86/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/86/</guid>
-    <pubDate>Thu, 19 Nov 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>年末年始に、ハローワーク・労働基準監督署・年金事務所の窓口や、e-Govの電子申請がいつ使えないのかを、どこで確かめればよいかを整理します。この記事は2026年11月14日時点で公表されている情報をもとにしています。法律で決まっていることと、各機関が自分で案内していることを分けて書きます。行政機関の休日に関する法律の第1条第1項は、次の日を「行政機関の休日」とし、行政機関の執務は原則として行わな…</description>
-  </item>
-  <item>
-    <title>育児休業中の社会保険料免除：月末に育休中か、同月14日以上。賞与は1か月超が条件</title>
-    <link>https://tadimaru.com/sharoben-news/83/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/83/</guid>
-    <pubDate>Wed, 18 Nov 2026 22:00:00 GMT</pubDate>
-    <category>法改正</category>
-    <description>育児休業中の健康保険・厚生年金保険の保険料は、月ごとの保険料なら「月末に育休中」か「同じ月に14日以上」、賞与の保険料なら「1か月超」の育休で免除されます。2022年10月の改正の内容を、冬の賞与を前に整理します。健康保険法第159条第1項と厚生年金保険法第81条の2第1項は、育児休業や、それに準ずる休業（以下まとめて「育休」）をしている被保険者について事業主が申出をしたとき、保険料を徴収しない…</description>
   </item>
 </channel>
 </rss>
