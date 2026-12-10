@@ -7,6 +7,22 @@
   <language>ja</language>
   <atom:link href="https://tadimaru.com/sharoben-news/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>年休を「その日はやめて」と言える？ 時季変更権と「事業の正常な運営を妨げる場合」</title>
+    <link>https://tadimaru.com/sharoben-news/119/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/119/</guid>
+    <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>年次有給休暇（年休）を労働者が日を指定して申し出たとき、会社は「その日はやめて」と言えるのでしょうか。この記事では、条文の「事業の正常な運営を妨げる場合」と、最高裁の2つの判決から、会社が使える時季変更権の考え方を整理します。労働基準法第39条第5項は、使用者は年休を労働者の請求する時季（いつ取るか）に与えなければならないと定めています。ただし、請求された時季に与えることが「事業の正常な運営を妨…</description>
+  </item>
+  <item>
+    <title>年金の2科目は「仕組み」で覚える 国民年金から順に、自分のねんきん定期便を手がかりに</title>
+    <link>https://tadimaru.com/sharoben-news/120/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/120/</guid>
+    <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
+    <category>学習</category>
+    <description>社労士試験の年金の2科目（国民年金法・厚生年金保険法）を、暗記ではなく「仕組み」として覚える方法を書きます。勉強の順番と、自分ごとにするコツを紹介します。あくまで筆者の個人的な経験と考えです。年金は「1階部分・2階部分」とよく言われます。国民年金が1階で、その上に厚生年金が乗っているイメージです。勉強もこの順番、つまり国民年金法から厚生年金保険法へ進むのが基本だと筆者は思っています。2つの法律は…</description>
+  </item>
+  <item>
     <title>会社の都合で休ませたら「休業手当」：平均賃金の60%以上、年末年始の休業はどう考える？</title>
     <link>https://tadimaru.com/sharoben-news/118/</link>
     <guid isPermaLink="true">https://tadimaru.com/sharoben-news/118/</guid>
@@ -229,22 +245,6 @@
     <pubDate>Mon, 23 Nov 2026 22:00:00 GMT</pubDate>
     <category>人事制度</category>
     <description>支給条件が就業規則であらかじめ明確で、会社に支払義務がある退職金は賃金にあたり、労働基準法の「全額払の原則」が及びます。それでも、労働者が退職に際し自分の意思で退職金を放棄することまでは、禁じられていません。本件では放棄は有効とされました。ただし条件があります。この記事では、最高裁第二小法廷 昭和48年1月19日判決をもとに、その条件を整理します。この判決文には会社名が出てきません。「上告人」（…</description>
-  </item>
-  <item>
-    <title>賃金支払いの5原則と例外：口座振込みの要件は労働者の同意、デジタル払いは国の指定を受けた事業者だけ</title>
-    <link>https://tadimaru.com/sharoben-news/90/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/90/</guid>
-    <pubDate>Sun, 22 Nov 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>労働基準法第24条の「5原則」と例外、口座振込みの要件、給与のデジタル払いの要点を整理します。口座振込みは、法令上の要件と通達（厚生労働省の局長通達で、法令そのものではありません）で示された指導事項を分けて見ます。労働基準法第24条は、賃金を「通貨で、直接労働者に、その全額を」（第1項）、「毎月一回以上、一定の期日を定めて」（第2項）支払うよう定めています。第24条が定めるこの5つのルール（通貨…</description>
-  </item>
-  <item>
-    <title>フレックスタイム制のきほん：清算期間は3か月以内、導入には就業規則と労使協定</title>
-    <link>https://tadimaru.com/sharoben-news/88/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/88/</guid>
-    <pubDate>Sat, 21 Nov 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>フレックスタイム制は、始業と終業の時刻を労働者が自分で決める制度です。導入に必要な手続き、清算期間の考え方、清算期間が1か月を超えるときの追加ルールと届出を、労働基準法と厚生労働省の手引きにそって整理します。労働基準法第32条の3第1項は、次の2つを求めています。厚生労働省『フレックスタイム制のわかりやすい解説＆導入の手引き』（2023年2月版。以下「手引き」）によると、導入すれば、1日8時間・…</description>
   </item>
 </channel>
 </rss>
