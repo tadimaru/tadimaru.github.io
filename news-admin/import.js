@@ -25,7 +25,17 @@ const IMAGE_LIMIT = 300 * 1024;
 $('pickFiles').onclick = () => $('importFiles').click();
 $('pickFolder').onclick = () => $('importFolder').click();
 $('importFiles').onchange = () => { importFiles([...$('importFiles').files]); $('importFiles').value = ''; };
-$('importFolder').onchange = () => { importFiles([...$('importFolder').files]); $('importFolder').value = ''; };
+$('importFolder').onchange = () => {
+  // フォルダを選んだときは、ブラウザが中を全部並べてくる。開く前に、要らないフォルダの中と .md・画像以外を外す
+  const passed = [];
+  let skippedInDirs = 0;
+  for (const f of $('importFolder').files) {
+    if (inSkippedDir(f.webkitRelativePath || f.name)) skippedInDirs++;
+    else if (isWantedName(f.name)) passed.push(f);
+  }
+  $('importFolder').value = '';
+  importFiles(passed, { skippedInDirs });
+};
 
 const drop = $('importDrop');
 drop.addEventListener('dragover', (e) => { e.preventDefault(); drop.classList.add('over'); });
@@ -34,17 +44,40 @@ drop.addEventListener('drop', async (e) => {
   e.preventDefault();
   drop.classList.remove('over');
   const entries = [...e.dataTransfer.items].map((i) => i.webkitGetAsEntry && i.webkitGetAsEntry()).filter(Boolean);
-  const files = entries.length ? (await Promise.all(entries.map(filesOfEntry))).flat() : [...e.dataTransfer.files];
-  importFiles(files);
+  if (!entries.length) { importFiles([...e.dataTransfer.files]); return; }
+  importMessage('フォルダの中を見ています…', true);
+  const counter = { skippedDirs: 0 };
+  const files = (await Promise.all(entries.map((en) => filesOfEntry(en, counter)))).flat();
+  importFiles(files, { skippedDirs: counter.skippedDirs });
 });
 
-// フォルダを落とされたら、中を全部たどる
-async function filesOfEntry(entry) {
+// 開かずに飛ばすフォルダ（2026-12-11。人事メディアを丸ごと落としても速いように）。
+// 選んだ／落としたいちばん上のフォルダ自身は飛ばさない（「公開済み」だけを落としたら、それは読む）
+const SKIP_DIRS = ['公開済み', '原典', '確認資料', '下書き'];
+function skipDirName(name, parent) {
+  return SKIP_DIRS.includes(name) || name.startsWith('デザイン案_') || (name === '写真' && parent === '画像');
+}
+// path は「人事メディア/記事/公開済み/a.md」（webkitRelativePath）か「/人事メディア/記事/公開済み」（entry.fullPath）。
+// isDir が false なら最後はファイル名なので見ない
+function inSkippedDir(path, isDir = false) {
+  const parts = path.normalize('NFC').split(/[\\/]/).filter(Boolean);
+  if (!isDir) parts.pop();
+  for (let i = 1; i < parts.length; i++) if (skipDirName(parts[i], parts[i - 1])) return true;
+  return false;
+}
+function isWantedName(name) {
+  return /\.(md|png|jpe?g)$/i.test(name);
+}
+
+// フォルダを落とされたら、中をたどる（飛ばすフォルダは中を見ない。.md・画像以外は File も作らない）
+async function filesOfEntry(entry, counter) {
   if (entry.isFile) {
+    if (!isWantedName(entry.name)) return [];
     const f = await new Promise((res, rej) => entry.file(res, rej));
     f.relPath = entry.fullPath; // 落としたフォルダの中の場所（同じ名前の画像の見分けに使う）
     return [f];
   }
+  if (inSkippedDir(entry.fullPath, true)) { counter.skippedDirs++; return []; }
   const reader = entry.createReader();
   const children = [];
   for (;;) {
@@ -52,14 +85,32 @@ async function filesOfEntry(entry) {
     if (!batch.length) break;
     children.push(...batch);
   }
-  return (await Promise.all(children.map(filesOfEntry))).flat();
+  return (await Promise.all(children.map((c) => filesOfEntry(c, counter)))).flat();
+}
+
+// 画像を前と同じか見分けるための控え（このブラウザに残す）。
+// 記事ファイル名 → { key: 画像ファイルの名前・大きさ・更新日時, hash: そのとき作った 1200×630 の ?v= }
+// 登録済みの記事の image_url の ?v= がこの hash で、画像ファイルの key も同じなら、作り直さずにそのまま使う
+const IMAGE_MEMO_KEY = 'newsAdmin.importImageMemo.v1';
+function loadImageMemo() {
+  try { return JSON.parse(localStorage.getItem(IMAGE_MEMO_KEY)) || {}; } catch (e) { return {}; }
+}
+function saveImageMemo(memo) {
+  try { localStorage.setItem(IMAGE_MEMO_KEY, JSON.stringify(memo)); } catch (e) { /* 残せなくても次に作り直すだけ */ }
+}
+function imageFileKey(f) {
+  return `${f.name.toLowerCase()}|${f.size}|${f.lastModified}`;
 }
 
 // ── 読み込み → 検査 ─────────────────────────────
-async function importFiles(files) {
+async function importFiles(files, skipInfo = {}) {
   for (const u of IMPORT.objectUrls) URL.revokeObjectURL(u);
   IMPORT.objectUrls = [];
   IMPORT.rows = []; IMPORT.skipped = []; IMPORT.activeName = null;
+  IMPORT.notRead = '';
+  const dirsText = SKIP_DIRS.join('・') + '・画像/写真・デザイン案_*';
+  if (skipInfo.skippedDirs) IMPORT.notRead = `フォルダ ${skipInfo.skippedDirs}個（${dirsText}）は中を開かずに飛ばしました`;
+  else if (skipInfo.skippedInDirs) IMPORT.notRead = `${skipInfo.skippedInDirs}ファイル（${dirsText} の中）は開かずに飛ばしました`;
   importMessage('読み込んでいます…', true);
 
   const images = new Map(); // ファイル名（小文字）→ File
@@ -75,12 +126,22 @@ async function importFiles(files) {
     }
   }
 
+  // 本文はドライブから取ってくるので、8本ずつ並べて読む（順番は元のまま）
+  const texts = new Array(mds.length);
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.min(8, mds.length) }, async () => {
+    while (next < mds.length) {
+      const i = next++;
+      try { texts[i] = await mds[i].text(); } catch (e) { texts[i] = null; }
+    }
+  }));
+
   const seen = new Map();
-  for (const f of mds) {
+  for (const [idx, f] of mds.entries()) {
     const name = f.name.replace(/\.md$/i, '');
     let parsed;
     try {
-      parsed = parseArticle(await f.text());
+      parsed = texts[idx] == null ? null : parseArticle(texts[idx]);
     } catch (e) {
       parsed = null;
     }
@@ -106,12 +167,27 @@ async function importFiles(files) {
     importMessage('先に supabase_news_bulk_import.sql を SQL Editor で流してください（読み込み直しで二重にならないための列がまだありません）。', false);
   }
 
+  // 先に登録済みと突き合わせ、画像が前と同じだと分かるものは作り直さない（切り抜き・縮小が重いので）
+  const memo = loadImageMemo();
+  let done = 0;
   for (const row of IMPORT.rows) {
     checkRow(row);
-    await prepareImage(row, images);
+    const found = findImage(row, images);
+    if (found) {
+      const reuse = reusableImageUrl(row, found, memo);
+      if (reuse) {
+        row.imageName = found.name;
+        row.imageUrl = reuse;
+        row.imageReused = true;
+      } else {
+        importMessage(`画像を準備しています…（${++done}本目）`, true);
+        await prepareImage(row, found, memo);
+      }
+    }
     matchExisting(row);
     row.selected = row.errors.length === 0 && row.changes !== 'none';
   }
+  saveImageMemo(memo);
   IMPORT.rows.sort((a, b) => a.name.localeCompare(b.name));
   renderImport();
   if (!IMPORT.rows.length) importMessage('取り込める記事（status: 公開OK）がありませんでした。', false);
@@ -224,8 +300,8 @@ function checkRow(row) {
   if (deep.length) warnings.push(`${deep.join('・')}行目：### は見出しにならない（# か ## にする）`);
 }
 
-// 画像：image の値か、同じ名前の .png / .jpg。1200×630 に切り抜いて縮め、300KB を超えたら止める
-async function prepareImage(row, images) {
+// 画像：image の値か、同じ名前の .png / .jpg。見つからなければ errors に足して null
+function findImage(row, images) {
   const wanted = (typeof row.fm.image === 'string' && row.fm.image) || '';
   const candidates = wanted ? [wanted] : [row.name + '.png', row.name + '.jpg', row.name + '.jpeg'];
   const base = (p) => p.split(/[\\/]/).pop().toLowerCase();
@@ -237,9 +313,22 @@ async function prepareImage(row, images) {
   }
   if (!found) {
     row.errors.push(wanted ? `画像「${wanted}」が見つからない（記事と一緒に選んでください）` : 'image（画像）が無い');
-    return;
+    return null;
   }
-  if (!/\.(png|jpe?g)$/i.test(found.name)) { row.errors.push('画像は PNG か JPEG だけ'); return; }
+  if (!/\.(png|jpe?g)$/i.test(found.name)) { row.errors.push('画像は PNG か JPEG だけ'); return null; }
+  return found;
+}
+
+// 登録済み（source_file が同じ）で、前に作ったときと同じ画像ファイル（名前・大きさ・更新日時）なら、登録済みの image_url を返す
+function reusableImageUrl(row, file, memo) {
+  const e = articles.find((a) => a.source_file === row.name);
+  const m = memo[row.name];
+  if (!e || !e.image_url || !m || m.key !== imageFileKey(file)) return null;
+  return e.image_url.endsWith('?v=' + m.hash) ? e.image_url : null;
+}
+
+// 1200×630 に切り抜いて縮め、300KB を超えたら止める
+async function prepareImage(row, found, memo) {
   row.imageName = found.name;
   try {
     row.imageBlob = await cropTo1200x630(found);
@@ -252,6 +341,7 @@ async function prepareImage(row, images) {
   }
   const digest = await crypto.subtle.digest('SHA-256', await row.imageBlob.arrayBuffer());
   row.imageHash = [...new Uint8Array(digest)].slice(0, 6).map((b) => b.toString(16).padStart(2, '0')).join('');
+  memo[row.name] = { key: imageFileKey(found), hash: row.imageHash };
   // 置き場は記事ごとに固定（読み込み直したら上書き）。URL の ?v= は画像が変わったときだけ変わる（古い画像が残って見えないように）
   const path = /^[A-Za-z0-9._-]+$/.test(row.name) ? `bulk/${row.name}.jpg` : `bulk/${row.imageHash}.jpg`;
   row.imagePath = path;
@@ -305,6 +395,7 @@ function renderImport() {
   $('importSummary').textContent = rows.length || IMPORT.skipped.length
     ? `取り込む候補 ${rows.length}本（うちエラー ${errors}本）・弾いたファイル ${IMPORT.skipped.length}件`
     : '';
+  $('importNotRead').textContent = IMPORT.notRead ? '読み込まなかったもの：' + IMPORT.notRead : '';
   $('importTable').classList.toggle('hidden', rows.length === 0);
   const tbody = $('importTable').querySelector('tbody');
   tbody.innerHTML = '';
@@ -337,7 +428,7 @@ function renderImport() {
     }
     tr.querySelector('.c').textContent = row.category;
     tr.querySelector('.p').textContent = publish;
-    tr.querySelector('.i').textContent = row.imageBlob ? `あり（${Math.round(row.imageBlob.size / 1024)}KB）` : 'なし';
+    tr.querySelector('.i').textContent = row.imageBlob ? `あり（${Math.round(row.imageBlob.size / 1024)}KB）` : row.imageReused ? 'あり（前と同じ）' : 'なし';
     tr.querySelector('.r').textContent = reg;
     if (row.result) {
       const cell = tr.querySelector('.result');
@@ -377,7 +468,7 @@ function previewRow(row) {
   fillPreview('ipv', {
     title: row.title, category: row.category, isPr: row.isPr,
     when: new Date(row.publishedAt || Date.now()),
-    src: row.previewSrc || '', body: row.body, linkUrl: row.linkUrl, linkLabel: row.linkLabel,
+    src: row.previewSrc || (row.imageReused ? row.imageUrl : ''), body: row.body, linkUrl: row.linkUrl, linkLabel: row.linkLabel,
   });
 }
 

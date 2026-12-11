@@ -224,6 +224,7 @@
       <input id="importFolder" type="file" webkitdirectory multiple class="hidden">
     </div>
     <div id="importSummary" class="hint" style="margin-top:12px"></div>
+    <div id="importNotRead" class="hint"></div>
     <table id="importTable" class="hidden">
       <thead><tr><th><input type="checkbox" id="importAll" title="すべて選ぶ"></th><th>見出し</th><th>種類</th><th>公開</th><th>画像</th><th>登録</th><th>結果</th></tr></thead>
       <tbody></tbody>
@@ -609,6 +610,6 @@ sb.auth.onAuthStateChange((event) => { if (event === 'SIGNED_OUT') show('login')
 refreshSession();
 </script>
 <!-- まとめて読み込む（上の sb・cropTo1200x630・renderMarkdown・fillPreview・loadList を使う） -->
-<script src="import.js?v=3"></script>
+<script src="import.js?v=4"></script>
 </body>
 </html>
