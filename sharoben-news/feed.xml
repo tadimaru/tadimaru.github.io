@@ -7,6 +7,22 @@
   <language>ja</language>
   <atom:link href="https://tadimaru.com/sharoben-news/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>労働基準法の改正の議論はいまどこ？ 連続勤務・法定休日・勤務間インターバル</title>
+    <link>https://tadimaru.com/sharoben-news/121/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/121/</guid>
+    <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
+    <category>法改正</category>
+    <description>労働基準法の見直しは、2026年12月3日時点でも何も決まっていません。この記事では、10月以降に労働政策審議会（厚生労働省の審議会）の労働条件分科会で出た論点を、人事・労務の担当者と受験生向けに整理します。分科会は9月16日の第211回で議論を再開し、その後も「労働基準関係法制について」を議題に開かれています。厚生労働省が示した論点の資料は、どれも問いの形で、結論を示したものではありません。法…</description>
+  </item>
+  <item>
+    <title>法改正は5月末ごろから、白書と統計は普段のニュースで 速報は先に予想してから見る</title>
+    <link>https://tadimaru.com/sharoben-news/122/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/122/</guid>
+    <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
+    <category>学習</category>
+    <description>社労士試験の勉強で、法改正と白書・統計をいつから追いかければよいのか、迷っている受験生に向けた記事です。筆者がどう考えていたかと、統計の速報を覚えやすくする見方を書きます。あくまで筆者の個人的な経験と考えです。12月のいまの段階で、すでに決まっている法改正を追いかけるところまでは必要ない、というのが筆者の考えです。筆者の記憶では、予備校の法改正のテキストが出てくるのは5月末ごろでした。市販の本も…</description>
+  </item>
+  <item>
     <title>年休を「その日はやめて」と言える？ 時季変更権と「事業の正常な運営を妨げる場合」</title>
     <link>https://tadimaru.com/sharoben-news/119/</link>
     <guid isPermaLink="true">https://tadimaru.com/sharoben-news/119/</guid>
@@ -229,22 +245,6 @@
     <pubDate>Tue, 24 Nov 2026 22:00:00 GMT</pubDate>
     <category>人事制度</category>
     <description>労働者が「同意した」「放棄した」と言えるのは、どんなときか。退職金の放棄で示された「自由な意思」の見方が使われた場面を、昭和48年の判決を出発点に、相殺・就業規則の変更・時間外手当の3つの最高裁判決で確かめます。退職金の放棄が争われた最高裁昭和48年1月19日判決（シンガー・ソーイング・メシーン事件）は、放棄の意思表示の効力を認めるには、自由な意思に基づくことが明確でなければならないとしました。…</description>
-  </item>
-  <item>
-    <title>新卒の就職内定率（10月1日現在）：2027年3月卒の大学生は73.0％</title>
-    <link>https://tadimaru.com/sharoben-news/91/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/91/</guid>
-    <pubDate>Mon, 23 Nov 2026 22:00:00 GMT</pubDate>
-    <category>採用</category>
-    <description>2027年3月に卒業予定の大学生の就職内定率（2026年10月1日現在）は73.0％で、前年同期より0.4ポイント低下しました。校種別・文理別・男女別の違いと、数字の読み方を、採用担当者向けにまとめます。この数字は、厚生労働省と文部科学省が共同で行った『令和8年度大学等卒業予定者の就職内定状況調査』（令和8年11月20日公表）の結果です。この調査の就職内定率は、就職希望者に対する、現時点での就職…</description>
-  </item>
-  <item>
-    <title>退職金の放棄は有効か：「自由な意思」の基準と全額払の原則（シンガー・ソーイング・メシーン事件）</title>
-    <link>https://tadimaru.com/sharoben-news/92/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/92/</guid>
-    <pubDate>Mon, 23 Nov 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>支給条件が就業規則であらかじめ明確で、会社に支払義務がある退職金は賃金にあたり、労働基準法の「全額払の原則」が及びます。それでも、労働者が退職に際し自分の意思で退職金を放棄することまでは、禁じられていません。本件では放棄は有効とされました。ただし条件があります。この記事では、最高裁第二小法廷 昭和48年1月19日判決をもとに、その条件を整理します。この判決文には会社名が出てきません。「上告人」（…</description>
   </item>
 </channel>
 </rss>
