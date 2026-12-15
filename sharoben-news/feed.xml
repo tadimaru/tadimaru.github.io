@@ -7,6 +7,22 @@
   <language>ja</language>
   <atom:link href="https://tadimaru.com/sharoben-news/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>使わなかった年休は繰り越せる？ 年休の時効は2年、賃金とは別</title>
+    <link>https://tadimaru.com/sharoben-news/129/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/129/</guid>
+    <pubDate>Mon, 14 Dec 2026 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>使わなかった年次有給休暇（年休）は、前年度の分に限って翌年度に繰り越せます。年休の請求権の時効は2年で、賃金の時効（法律上は5年、当分の間は3年）とは別です。人事・労務の担当者向けに、その違いと、繰越分と「年5日」の関係を整理します。労働基準法第39条は年休の付与を定めていますが、「繰り越す」という言葉は出てきません。繰越しは、時効（一定期間、権利を使わないと消える仕組み）の規定から導かれる扱い…</description>
+  </item>
+  <item>
+    <title>毎月勤労統計 10月分速報：現金給与総額3.6％増、実質賃金は0.9％増</title>
+    <link>https://tadimaru.com/sharoben-news/130/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/130/</guid>
+    <pubDate>Mon, 14 Dec 2026 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>厚生労働省が2026年12月8日に公表した「毎月勤労統計調査」の10月分結果速報から、名目賃金・実質賃金・労働時間の動きを、9月分の確報と比べながら整理します。現金給与総額は3.6％増、実質賃金（消費者物価指数の「持家の帰属家賃を除く総合」で実質化）は0.9％増でした。10月分は確報ではなく「速報」です。厚生労働省は「速報値は、確報で改訂される場合があります」としており、10月分の確報は2026…</description>
+  </item>
+  <item>
     <title>固定残業代（みなし残業）が認められる条件：通常の賃金と分けられるか</title>
     <link>https://tadimaru.com/sharoben-news/127/</link>
     <guid isPermaLink="true">https://tadimaru.com/sharoben-news/127/</guid>
@@ -229,22 +245,6 @@
     <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
     <category>人事制度</category>
     <description>退職届を出したあとでも、民法の錯誤や強迫に当たる場合は、意思表示（「辞めます」のように、法的な効果を生じさせるための気持ちの表明）を取り消せる場合があります。この記事では、2020年4月1日施行の民法改正で錯誤の効果が「無効」から「取消し」に変わったこと、取消しの効果と期限、そして「撤回」との違いを整理します。撤回については、公務員の退職願を扱った最高裁判決を例にします（民間企業の退職届の判決で…</description>
-  </item>
-  <item>
-    <title>特定社労士の「和解の交渉」は条文でどう書かれている？ 手続の開始から終了までの間</title>
-    <link>https://tadimaru.com/sharoben-news/101/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/101/</guid>
-    <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>社会保険労務士法2条3項2号は、特定社労士の「和解の交渉」を「紛争解決手続の開始から終了に至るまでの間」のものと書いています。この記事は、その条文と関連する条文を整理するものです。扱うのは、特定社労士が代理できる手続、2条3項が挙げる事務、民間紛争解決手続の120万円の線、2条4項、弁護士法72条です。実際の依頼が手続の内か外か、弁護士法との関係はどうかといった当てはめは扱いません。特定社会保険…</description>
-  </item>
-  <item>
-    <title>冬の賞与：支給日に在籍していない人には払わなくてよい？ 大和銀行事件</title>
-    <link>https://tadimaru.com/sharoben-news/98/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/98/</guid>
-    <pubDate>Fri, 27 Nov 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>賞与の支給日より前に退職した人に、賞与を払わなくてよいのでしょうか。最高裁第一小法廷の昭和57年10月7日判決は、ある銀行の元従業員が、賞与の支給日より前に退職しており、その賞与の受給権（賞与を請求できる権利）を持たないと判断しました。ただし、この事案の事実関係のもとでの判断で、支給日在籍要件（支給日に在籍している人にだけ賞与を払うという条件）が一般に有効だと述べたものではありません。この判決文…</description>
   </item>
 </channel>
 </rss>
