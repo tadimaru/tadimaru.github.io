@@ -7,6 +7,22 @@
   <language>ja</language>
   <atom:link href="https://tadimaru.com/sharoben-news/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>給料日が休日のとき：条文に定めはなく、モデル就業規則の例は「前日に繰り上げ」</title>
+    <link>https://tadimaru.com/sharoben-news/131/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/131/</guid>
+    <pubDate>Tue, 15 Dec 2026 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>給料日（法律上は賃金の支払日）が休日に当たるとき、前に払うのか、後ろに払うのか。労働基準法の条文は前か後ろかを決めておらず、厚生労働省のモデル就業規則の例は「前日に繰り上げ」です。人事・労務の担当者向けに、条文が求める「一定の期日」の意味と、この冬の暦で気をつけたい日を整理します。労働基準法第24条第2項は、賃金を「毎月一回以上、一定の期日を定めて」支払うよう定めています。臨時に支払われる賃金や…</description>
+  </item>
+  <item>
+    <title>休んだときのお金の違い 傷病手当金・休業補償給付・基本手当の分け方</title>
+    <link>https://tadimaru.com/sharoben-news/132/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/132/</guid>
+    <pubDate>Tue, 15 Dec 2026 22:00:00 GMT</pubDate>
+    <category>学習</category>
+    <description>仕事を休むときや仕事を離れたときの給付は、健康保険・労災保険・雇用保険のそれぞれにあり、名前も似ています。この記事では、傷病手当金・休業補償給付・基本手当の3つを中心に、場面・待期・額の違いを整理し、取り違えにくくする区別のしかたを紹介します。健康保険の傷病手当金と雇用保険の傷病手当は、別の給付です。待期は、給付が始まるまでの数日間です。傷病手当金の待期も、労災の最初の3日間も「3日」ですが、意…</description>
+  </item>
+  <item>
     <title>使わなかった年休は繰り越せる？ 年休の時効は2年、賃金とは別</title>
     <link>https://tadimaru.com/sharoben-news/129/</link>
     <guid isPermaLink="true">https://tadimaru.com/sharoben-news/129/</guid>
@@ -229,22 +245,6 @@
     <pubDate>Mon, 30 Nov 2026 22:00:00 GMT</pubDate>
     <category>人事制度</category>
     <description>和解書や合意書にある「その余の債権債務はない」という一文（清算条項）で、未払の残業代などの賃金はどうなるのか。民法と労働基準法の考え方を押さえ、下級審（最高裁より下の裁判所）の裁判例4つを見ます。人事・労務の担当者と、労働基準法を学ぶ受験生向けです。清算条項は、和解書や合意書でよく使われる条項の呼び名で、民法の条文にこの言葉はありません。「本和解条項に定めるほか、何らの債権債務のないことを相互に…</description>
-  </item>
-  <item>
-    <title>この時期は模試より、問題文を1問ずつ読める力を 疲れの正体は「法律の文章」</title>
-    <link>https://tadimaru.com/sharoben-news/102/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/102/</guid>
-    <pubDate>Sun, 29 Nov 2026 22:00:00 GMT</pubDate>
-    <category>学習</category>
-    <description>模試や答案練習（本番と同じ形式で解く練習）を、この時期にどう考えればよいのか。この記事では、直前期ではない今の時期に、模試よりも大事だと筆者が考えることを書きます。それは、問題文を1問ずつ読んで、正誤を判断できる状態です。あくまで筆者の個人的な考えです。筆者の感覚では、模試はもう少し先の時期に受けるものです。今は、模試のことをあまり考えなくてよいと思います。社労士試験はマークシートです。記述式の…</description>
-  </item>
-  <item>
-    <title>退職届は取り消せる？ 錯誤と強迫、公務員の退職願の「撤回」判決を例に</title>
-    <link>https://tadimaru.com/sharoben-news/100/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/100/</guid>
-    <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>退職届を出したあとでも、民法の錯誤や強迫に当たる場合は、意思表示（「辞めます」のように、法的な効果を生じさせるための気持ちの表明）を取り消せる場合があります。この記事では、2020年4月1日施行の民法改正で錯誤の効果が「無効」から「取消し」に変わったこと、取消しの効果と期限、そして「撤回」との違いを整理します。撤回については、公務員の退職願を扱った最高裁判決を例にします（民間企業の退職届の判決で…</description>
   </item>
 </channel>
 </rss>
