@@ -7,6 +7,14 @@
   <language>ja</language>
   <atom:link href="https://tadimaru.com/sharoben-news/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>会社の「採用の自由」はどこまで？ 三菱樹脂事件の最高裁判決と、思想・信条の扱い</title>
+    <link>https://tadimaru.com/sharoben-news/137/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/137/</guid>
+    <pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate>
+    <category>採用</category>
+    <description>昭和48年（1973年）の最高裁大法廷判決（通称・三菱樹脂事件）は、当時の法律のもとでの判断として、会社には「誰を雇うか」を決める自由があると述べました。思想・信条を理由に採用を断っても、当然に違法とはいえない、という内容です。ただし、この判決は「どちらが勝ったか」を決めたものではありません。判決が述べたこと、述べていないこと、いまの採用のルールとの違いを整理します。判決文によると、事案はこうで…</description>
+  </item>
+  <item>
     <title>会社が命じた精密検診を拒んだら懲戒できる？ 最高裁は、条件つきで戒告を認めた</title>
     <link>https://tadimaru.com/sharoben-news/135/</link>
     <guid isPermaLink="true">https://tadimaru.com/sharoben-news/135/</guid>
@@ -237,14 +245,6 @@
     <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
     <category>学習</category>
     <description>この記事では、筆者がやらなかった勉強法と、その代わりにやっていたこと、そして応用の問題集より基礎を先にしたい理由を書きます。あくまで筆者の個人的な経験と考えで、すべての人に当てはまる話ではありません。先に書いておくと、すべての人に「これはやらないほうがよい」と言えることは、あまりないと思います。手を広げられるなら、広げたほうがよいとも思っています。筆者は、お金を払って予備校に通っていたので、配ら…</description>
-  </item>
-  <item>
-    <title>職場のトラブルを「あっせん」で解決する：申請から打切りまで、令和7年度の申請は4,486件</title>
-    <link>https://tadimaru.com/sharoben-news/106/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/106/</guid>
-    <pubDate>Wed, 02 Dec 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>解雇、いじめ、労働条件の引き下げなどの職場のトラブルを、都道府県労働局の紛争調整委員会の「あっせん」で話し合う流れが分かります。厚生労働省の発表では、令和7年度の申請は4,486件でした。人事・労務の担当者と社労士試験の受験生に向けて整理します。厚生労働省の案内によると、都道府県労働局は、総合労働相談、助言・指導、あっせんの3つの紛争解決援助制度を用意しています。労働者、事業主のどちらからでも利…</description>
   </item>
 </channel>
 </rss>
