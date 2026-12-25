@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>たでぃまるの運転ゲーム</title>
+<meta name="description" content="運転台から、運転席から。たでぃまるの運転ゲーム、電車運転ゲーム「東湾線・地下鉄わかば線編」とバス運転ゲーム「浜之台市営バス編」のご案内です。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="たでぃまるの運転ゲーム【電車・バス】">
+<meta property="og:description" content="電車運転ゲーム「東湾線・地下鉄わかば線編」と、バス運転ゲーム「浜之台市営バス編」のご案内です。">
+<meta property="og:url" content="https://tadimaru.com/unten/">
+<meta property="og:image" content="https://tadimaru.com/bus/img/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#ffffff;--panel:#f2f4f7;--line:#dde2ea;
+  --ink:#12233a;--sub:#4f5d70;
+  --navy:#12233a;--amber:#f0a01a;--deep:#0a1626;
+  --train:#1f6fb2;--bus:#2f5d46;
+  --shadow:0 18px 36px -20px rgba(18,35,58,.45);
+  --display:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;
+  --body:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.8}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:20px}
+header.top{padding-block:56px 28px;text-align:center}
+.kicker{font-family:var(--display);font-weight:700;font-size:14px;letter-spacing:.12em;color:var(--sub)}
+h1{font-family:var(--display);font-weight:900;font-size:clamp(28px,5vw,40px);line-height:1.35;margin:8px 0 10px;text-wrap:balance}
+.lead{color:var(--sub);margin:0}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;padding-block:20px 64px}
+.game{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);text-decoration:none;color:inherit;transition:transform .15s ease}
+.game:hover{transform:translateY(-3px)}
+.game:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.game>img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.ttl{display:flex;align-items:center;gap:12px}
+.ttl img{width:48px;height:48px;border-radius:12px;flex:none}
+.body{display:flex;flex-direction:column;gap:10px;padding:22px 24px 26px;flex:1}
+.chip{align-self:flex-start;font-family:var(--display);font-weight:700;font-size:13px;color:#fff;border-radius:999px;padding:3px 12px}
+.train .chip{background:var(--train)}
+.bus .chip{background:var(--bus)}
+.game h2{font-family:var(--display);font-weight:900;font-size:22px;line-height:1.4;margin:0}
+.game h2 small{display:block;font-size:15px;font-weight:700;color:var(--sub)}
+.game p{margin:0;color:var(--sub)}
+.go{margin-top:auto;padding-top:6px;font-family:var(--display);font-weight:700}
+.train .go{color:var(--train)}
+.bus .go{color:var(--bus)}
+footer{border-top:1px solid var(--line);padding-block:24px;font-size:13px;color:var(--sub);text-align:center}
+footer a{color:var(--sub)}
+@media (prefers-reduced-motion:reduce){.game{transition:none}.game:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="top wrap">
+  <div class="kicker">TADIMARU DRIVING GAMES</div>
+  <h1>運転台から、運転席から。</h1>
+  <p class="lead">たでぃまるの運転ゲームです。遊びたい作品を選んでください。</p>
+</header>
+<main class="wrap games">
+  <a class="game train" href="/drive/">
+    <img src="/drive/img/08_evening_ground.jpg" alt="夕方の地上区間を運転台から見たところ" width="1400" height="644">
+    <div class="body">
+      <span class="chip">電車</span>
+      <div class="ttl"><img src="/drive/img/icon.png" alt="" width="48" height="48"><h2>電車運転ゲーム<small>東湾線・地下鉄わかば線編</small></h2></div>
+      <p>路線のすべての電車が一つのダイヤで走る中、起きる出来事に運転台から対処します。</p>
+      <p>iPhone・Android</p>
+      <span class="go">くわしく見る →</span>
+    </div>
+  </a>
+  <a class="game bus" href="/bus/">
+    <img src="/bus/img/01.jpg" alt="夕方、運転席から停留所に寄せていくところ" width="1920" height="1080">
+    <div class="body">
+      <span class="chip">バス</span>
+      <div class="ttl"><img src="/bus/icon.png" alt="" width="48" height="48"><h2>バス運転ゲーム<small>浜之台市営バス編</small></h2></div>
+      <p>架空の港町『浜之台』の市営バスを運転します。停留所にぴったり停めてお客さまを乗せ、終点まで安全に乗務しましょう。</p>
+      <p>Steam（Windows）・近日公開</p>
+      <span class="go">くわしく見る →</span>
+    </div>
+  </a>
+</main>
+<footer>
+  <a href="/privacy/">プライバシーポリシー</a>　<a href="/">合同会社たでぃまる</a><br>© 合同会社たでぃまる
+</footer>
+</body>
+</html>
