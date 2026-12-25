@@ -220,6 +220,13 @@ dialog.zoom::backdrop{background:rgba(6,12,22,.88)}
 dialog.zoom img{width:100%;height:auto;max-height:86vh;object-fit:contain;border-radius:12px;cursor:zoom-out}
 dialog.zoom p{color:#dfe7f1;text-align:center;font-size:14px;margin:10px 0 0}
 dialog.zoom button{position:absolute;top:-14px;right:-6px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--navy);font-size:22px;cursor:pointer;box-shadow:var(--shadow)}
+.thumbs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:30px}
+.thumbs .ph{border-radius:10px;padding:3px;box-shadow:none}
+.thumbs .ph>img{border-radius:7px;display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media (min-width:760px){.thumbs{grid-template-columns:repeat(4,1fr);gap:12px}}
+dialog.zoom .zn{top:50%;right:auto;left:-10px;margin-top:-22px;font-size:28px;line-height:1}
+dialog.zoom .zn.next{left:auto;right:-10px}
+dialog.zoom .zn[hidden]{display:none}
 dialog.zoom button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
 </style>
 </head>
@@ -230,7 +237,7 @@ dialog.zoom button:focus-visible{outline:3px solid var(--amber);outline-offset:2
     <img src="icon.png" alt="" width="30" height="30">
     <b>バス運転ゲーム</b>
     <nav aria-label="ページ内">
-      <a href="#routes">路線紹介</a><a href="#job">ゲーム紹介</a><a href="#bus">バス紹介</a><a href="#town">ゲームシステム</a><a href="#product">製品情報</a><a href="#faq">FAQ</a>
+      <a href="#routes">路線紹介</a><a href="#job">ゲーム紹介</a><a href="#bus">バス紹介</a><a href="#town">ゲームシステム</a><a href="#product">製品情報</a><a href="#gallery">ギャラリー</a><a href="#faq">FAQ</a>
     </nav>
     <a class="go" href="https://store.steampowered.com/app/5817030/?utm_source=bus_page&amp;l=japanese" target="_blank" rel="noopener">Steam で見る</a>
   </div>
@@ -561,7 +568,43 @@ dialog.zoom button:focus-visible{outline:3px solid var(--amber);outline-offset:2
   </div>
 </section>
 
-<section class="alt" id="faq">
+<section class="alt" id="gallery">
+  <div class="wrap">
+    <p class="kicker">Gallery</p>
+    <h2>ギャラリー</h2>
+    <p class="lead">ゲームの画面をまとめて見られます。写真を選ぶと大きく表示します。</p>
+    <div class="thumbs">
+      <div class="ph"><img src="img/01.jpg" alt="夕方、運転席から停留所に寄せていくところ" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/25.jpg" alt="桜並木の道を走るバス" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/26.jpg" alt="夜、線路沿いの道を走るバスと、となりを走る電車" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/02.jpg" alt="運河の橋を渡るバスと、新都心のビル" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/03.jpg" alt="夜、新都心のビル群を背に橋を渡るバス" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/04.jpg" alt="昼の商店街を走るバス" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/05.jpg" alt="新都心の並木の大通りを走るバス" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/06.jpg" alt="ふ頭のクレーンの前を走るバス" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/07.jpg" alt="坂の上から見下ろした浜41 の街" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/08.jpg" alt="運賃箱と運賃表示器" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/09.jpg" alt="停留所で扉を開けたところ。乗り降りの様子を映す小窓が出ている" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/10.jpg" alt="1台目のバスの外観" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/11.jpg" alt="1台目の前の顔" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/12.jpg" alt="1台目の車内" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/13.jpg" alt="1台目の運転席" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/14.jpg" alt="2台目の外観" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/15.jpg" alt="2台目の前の顔" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/16.jpg" alt="2台目の車内" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/17.jpg" alt="2台目の運転席" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/18.jpg" alt="夜、明かりが点いた運転席の計器" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/19.jpg" alt="夜の停留所に止まっているバス" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/20.jpg" alt="雨の日の運転席。ワイパーが動いている" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/21.jpg" alt="雪の日の商店街" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/22.jpg" alt="首を振って横断歩道の左右を確かめる運転席" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/23.jpg" alt="バス会社の画面。会社のマークと塗装を選ぶ" width="1920" height="1080" loading="lazy"></div>
+      <div class="ph"><img src="img/24.jpg" alt="結果画面。停車・速度・放送・乗り心地の評価と、停留所ごとの記録" width="1920" height="1080" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
   <div class="wrap">
     <p class="kicker">よくある質問</p>
     <h2>FAQ</h2>
@@ -635,6 +678,8 @@ dialog.zoom button:focus-visible{outline:3px solid var(--amber);outline-offset:2
 </script>
 <dialog class="zoom" id="zoom" aria-label="拡大した画像">
   <button type="button" id="zoomClose" aria-label="閉じる">&#215;</button>
+  <button type="button" class="zn prev" id="zoomPrev" aria-label="前の写真" hidden>&#8249;</button>
+  <button type="button" class="zn next" id="zoomNext" aria-label="次の写真" hidden>&#8250;</button>
   <img id="zoomImg" alt="">
   <p id="zoomCap"></p>
 </dialog>
@@ -644,7 +689,20 @@ dialog.zoom button:focus-visible{outline:3px solid var(--amber);outline-offset:2
   const dlg = document.getElementById('zoom');
   const zi = document.getElementById('zoomImg');
   const zc = document.getElementById('zoomCap');
-  const open = img => { zi.src = img.currentSrc || img.src; zi.alt = img.alt; zc.textContent = img.alt; dlg.showModal(); };
+  const galImgs = [...document.querySelectorAll('.thumbs .ph > img')];
+  const prevB = document.getElementById('zoomPrev'), nextB = document.getElementById('zoomNext');
+  let gi = -1;
+  const show = img => { zi.src = img.currentSrc || img.src; zi.alt = img.alt; zc.textContent = img.alt; };
+  const open = img => {
+    gi = galImgs.indexOf(img);
+    prevB.hidden = nextB.hidden = gi < 0;
+    show(img);
+    if (!dlg.open) dlg.showModal();
+  };
+  const step = d => { if (gi < 0) return; gi = (gi + d + galImgs.length) % galImgs.length; show(galImgs[gi]); };
+  prevB.addEventListener('click', e => { e.stopPropagation(); step(-1); });
+  nextB.addEventListener('click', e => { e.stopPropagation(); step(1); });
+  dlg.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') step(-1); else if (e.key === 'ArrowRight') step(1); });
   document.querySelectorAll('.ph > img').forEach(img => {
     img.tabIndex = 0;
     img.setAttribute('role', 'button');
