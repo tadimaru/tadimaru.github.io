@@ -7,6 +7,22 @@
   <language>ja</language>
   <atom:link href="https://tadimaru.com/sharoben-news/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>社労士でない人は、社会保険の書類を作れる？ 社労士法の「業務」と「名称」の制限</title>
+    <link>https://tadimaru.com/sharoben-news/148/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/148/</guid>
+    <pubDate>Thu, 24 Dec 2026 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>社労士でない人でも、労働・社会保険の書類を作れる場合があります。社会保険労務士法（社労士法）が禁じるのは「他人の求めに応じ」「報酬を得て」「業として」の3つがそろった場合です。この記事では、会社の人事担当者が自社の手続きをする場合と、「社労士」の名称を使うことの制限を整理します。10月16日の「人事の仕事とは何か：採用・労務・育成・制度の4つの柱」で触れた、社労士の業務と人事担当者の仕事の違いの…</description>
+  </item>
+  <item>
+    <title>休憩時間のルール：途中に・一斉に・自由に、一斉付与の例外は2通り</title>
+    <link>https://tadimaru.com/sharoben-news/149/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/149/</guid>
+    <pubDate>Thu, 24 Dec 2026 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>年末は店や窓口が忙しく、休憩を交替で回したくなる時期です。労働基準法の休憩のルールは、「途中に・一斉に・自由に」の3つの原則に整理できます。人事・労務の担当者と受験生に向けて、一斉に休憩を与えない例外が2通りあることを中心に説明します。労働基準法第34条は3つの項に分かれ、それぞれ別の決まりを置いています。この3つは、条文の項ごとの規定を覚えやすくまとめた言い方で、条文に「3原則」という名はあり…</description>
+  </item>
+  <item>
     <title>徴収法はどう勉強した？ 期限は「すぐやるか、手間がかかるか」で、メリット制は図で覚えた筆者の方法</title>
     <link>https://tadimaru.com/sharoben-news/146/</link>
     <guid isPermaLink="true">https://tadimaru.com/sharoben-news/146/</guid>
@@ -229,22 +245,6 @@
     <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
     <category>人事制度</category>
     <description>年次有給休暇（年休）を労働者が日を指定して申し出たとき、会社は「その日はやめて」と言えるのでしょうか。この記事では、条文の「事業の正常な運営を妨げる場合」と、最高裁の2つの判決から、会社が使える時季変更権の考え方を整理します。労働基準法第39条第5項は、使用者は年休を労働者の請求する時季（いつ取るか）に与えなければならないと定めています。ただし、請求された時季に与えることが「事業の正常な運営を妨…</description>
-  </item>
-  <item>
-    <title>年金の2科目は「仕組み」で覚える 国民年金から順に、自分のねんきん定期便を手がかりに</title>
-    <link>https://tadimaru.com/sharoben-news/120/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/120/</guid>
-    <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
-    <category>学習</category>
-    <description>社労士試験の年金の2科目（国民年金法・厚生年金保険法）を、暗記ではなく「仕組み」として覚える方法を書きます。勉強の順番と、自分ごとにするコツを紹介します。あくまで筆者の個人的な経験と考えです。年金は「1階部分・2階部分」とよく言われます。国民年金が1階で、その上に厚生年金が乗っているイメージです。勉強もこの順番、つまり国民年金法から厚生年金保険法へ進むのが基本だと筆者は思っています。2つの法律は…</description>
-  </item>
-  <item>
-    <title>会社の都合で休ませたら「休業手当」：平均賃金の60%以上、年末年始の休業はどう考える？</title>
-    <link>https://tadimaru.com/sharoben-news/118/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/118/</guid>
-    <pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>会社の都合で従業員を休ませたとき、会社は原則として平均賃金の60%以上の「休業手当」を払う必要があります（天災などの不可抗力による休業は別です）。この記事では、どんな休みが対象になるか、休日との関係、年末年始の休業の考え方を整理します。労働基準法第26条は、使用者の責に帰すべき事由による休業の場合、使用者は休業期間中、その労働者に平均賃金の100分の60以上の手当を払わなければならないとしていま…</description>
   </item>
 </channel>
 </rss>
