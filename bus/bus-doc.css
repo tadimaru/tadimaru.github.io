@@ -1,0 +1,16 @@
+/* バス運転ゲームの下のページ（取扱説明書・お問い合わせ）。土台は /drive/drive.css、ここは色と写真の形だけ（2026-12-27） */
+:root{
+  --ink:#12233a;--sub:#4f5d70;--panel:#f2f4f7;--line:#dde2ea;
+  --green:#2f5d46;--green-bg:#2f5d46;--blue:#2f5d46;
+}
+.shot img{aspect-ratio:16/9;object-fit:cover}
+/* 写真がまだ無い所の枠（撮ったら img に差しかえる） */
+.shot .todo{
+  aspect-ratio:16/9;border-radius:15px;display:grid;place-items:center;text-align:center;padding:16px;
+  background:linear-gradient(160deg,#2a4766,#12233a 60%,#0a1626);color:#dfe7f1;border:1px dashed rgba(255,255,255,.3);
+  font-size:13.5px;line-height:1.7;
+}
+.shot .todo b{display:block;font-family:var(--num);font-size:20px;color:#f0a01a}
+.draft{background:#fdf7e6;border:1px solid #e2b23a;border-radius:12px;padding:10px 14px;font-size:14px;color:#6b4a00}
+.keys.k3 .key{grid-template-columns:minmax(8.5em,auto) 1fr 1fr}
+@media (max-width:560px){.keys.k3 .key{grid-template-columns:1fr}}
