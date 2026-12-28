@@ -7,6 +7,22 @@
   <language>ja</language>
   <atom:link href="https://tadimaru.com/sharoben-news/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>内定の取消しはどこまでできる？ 大日本印刷事件と「解約権留保付」の労働契約</title>
+    <link>https://tadimaru.com/sharoben-news/153/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/153/</guid>
+    <pubDate>Sun, 27 Dec 2026 22:00:00 GMT</pubDate>
+    <category>採用</category>
+    <description>新卒の学生に出した内定を、会社は後から取り消せるのか。最高裁の昭和54年（1979年）7月20日判決（通称・大日本印刷事件）をもとに答えます。結論は、いつでも自由にはできない、ということです。この事件では、内定のときから分かっていた事情を理由にした取消しは認められませんでした。ただし、この結論は、その事件の事実関係のもとでの判断です。この判決は、採用内定の実態は多様なので、その法的な性質を一律に…</description>
+  </item>
+  <item>
+    <title>フリーランスに仕事を頼む会社の義務：発注者の区分と委託の期間で変わる</title>
+    <link>https://tadimaru.com/sharoben-news/154/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/154/</guid>
+    <pubDate>Sun, 27 Dec 2026 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>フリーランスに仕事を頼むとき、会社がしなければならないことは、自社に従業員がいるかどうかと、委託が何か月続くかで変わります。取引条件を示す義務は、従業員のいない発注者にもかかります。従業員を使う会社などには報酬の支払期日などが加わり、6か月以上の委託にはさらに配慮と30日前の予告が加わります。人事・労務の担当者向けに、「特定受託事業者に係る取引の適正化等に関する法律」（フリーランス・事業者間取引…</description>
+  </item>
+  <item>
     <title>有期の労働契約は何年まで結べる？ 原則3年、高度な専門的知識をもちその業務に就く人と契約時に60歳以上の人は5年</title>
     <link>https://tadimaru.com/sharoben-news/151/</link>
     <guid isPermaLink="true">https://tadimaru.com/sharoben-news/151/</guid>
@@ -229,22 +245,6 @@
     <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
     <category>人事制度</category>
     <description>会社が一方的に就業規則を変えたとき、同意していない労働者にも及ぶのか。最高裁大法廷の秋北バス事件判決（昭和43年12月25日）は、原則は許されないが、規則が合理的なら同意のない労働者にも及ぶ、と判断しました。事案と結論、労働契約法との関係を整理します。「秋北バス事件」は通称で、厚生労働省の通達もこの呼び名を使っています。裁判所のサイトに載る事件名は「就業規則の改正無効確認請求」です。55歳の定年…</description>
-  </item>
-  <item>
-    <title>転勤の命令は断れる？ 東亜ペイント事件、会社と労働者どちらが勝った？</title>
-    <link>https://tadimaru.com/sharoben-news/123/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/123/</guid>
-    <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>転勤の命令に、労働者は従わなければならないのか。転勤命令の有効性が争われた最高裁判決（昭和61年7月14日）を取り上げ、「どちらが勝ったのか」と、転勤命令が権利の濫用になる場合の考え方を整理します。この判決は、厚生労働省「確かめよう労働条件」で「東亜ペイント事件」と呼ばれています（判決文では当事者の名前は伏せられています）。この記事でも同じ呼び方を使います。労働者は、神戸営業所で営業を担当する主…</description>
-  </item>
-  <item>
-    <title>間違えた問題は、解説を読んで終わりにしない 論点まで理解し、翌日にもう一度見る</title>
-    <link>https://tadimaru.com/sharoben-news/124/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/124/</guid>
-    <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
-    <category>学習</category>
-    <description>社労士試験の勉強で、間違えた問題をどう扱うかを、4つのレベルに分けて考える記事です。解説を読んだだけで終わっていないか、振り返るきっかけにしてください。普段の問題集と模試とでは向き合い方が少し変わる気もしますが、ここでは「間違えた問題をどうするか」に絞って書きます。あくまで筆者の個人的な考えです。筆者は、間違えた問題への向き合い方を、次の4つに分けて考えています。レベル1の人は、あまりいないので…</description>
   </item>
 </channel>
 </rss>
