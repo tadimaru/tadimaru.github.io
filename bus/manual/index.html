@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="バス運転ゲーム（浜之台市営バス編）の取扱説明書。はじめての運転を写真で。運転席の画面の見かた、操作の一覧、ハンドルコントローラー、結果と採点、設定、配信・実況ガイドライン。">
+<meta name="description" content="バス運転ゲーム（浜之台市営バス編）の取扱説明書。はじめての運転を写真で。運転席の画面の見かた、操作の一覧、ハンドルコントローラー、マニュアル運転、結果と採点、設定、配信・実況ガイドライン。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="取扱説明書 — バス運転ゲーム">
 <meta property="og:url" content="https://tadimaru.com/bus/manual/">
@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Barlow:wght@600;700&display=swap">
 <link rel="stylesheet" href="/drive/drive.css?v=20261028c">
-<link rel="stylesheet" href="/bus/bus-doc.css?v=20261227a">
+<link rel="stylesheet" href="/bus/bus-doc.css?v=20261228a">
 <title>取扱説明書｜バス運転ゲーム</title>
 </head>
 <body>
@@ -41,9 +41,6 @@
 <section class="doc">
   <div class="wrap">
 
-    <!-- 下書きの印：写真を入れて本文を確かめたら、この段を消してから公開する（2026-12-27） -->
-    <p class="draft"><b>下書き</b>　写真はこれから撮ります。章 1〜8 の文は確認の前のものです。</p>
-
     <nav class="toc" aria-label="目次">
       <b>目次</b>
       <ol>
@@ -55,6 +52,7 @@
         <li><a href="#weather">時間帯と天気</a></li>
         <li><a href="#company">バス会社</a></li>
         <li><a href="#settings">設定とポーズ</a></li>
+        <li><a href="#manual">マニュアル運転</a></li>
         <li><a href="#trouble">困ったときは</a></li>
         <li><a href="#streaming">配信・実況ガイドライン</a></li>
       </ol>
@@ -66,34 +64,39 @@
       <p>まず <b>教習所</b> で練習して、それから <b>浜10</b> を 1 本走ってみましょう。キーは、キーボードとマウスで遊ぶときのものです。</p>
       <ol class="steps">
         <li>
-          <div class="shot"><div class="todo"><span><b>M-01</b>タイトルの画面。「教習所」に丸</span></div></div>
+          <div class="shot"><img src="/bus/img/manual/m01.jpg?v=20261228a" alt="タイトルの画面。教習所の行" loading="lazy" width="1280" height="720"></div>
           <h3>教習所で練習する</h3>
           <p>タイトルの <b>教習所</b> を選びます。6 つのレッスンで、運転の基本を順に練習できます。</p>
         </li>
         <li>
-          <div class="shot"><div class="todo"><span><b>M-02</b>町の地図。「浜10」と「初心者向け」の札に丸</span></div></div>
+          <div class="shot"><img src="/bus/img/manual/m02.jpg?v=20261228a" alt="系統を選ぶ画面。浜10 に「初心者向け」の札" loading="lazy" width="1280" height="720"></div>
           <h3>系統を選ぶ</h3>
-          <p>タイトルの <b>始める</b> → 町の地図で系統を選びます。はじめは <b>初心者向け</b> の札がついた <b>浜10</b> を。</p>
+          <p>タイトルの <b>始める</b> → 系統を選んで <b>この系統にする</b>。はじめは <b>初心者向け</b> の札がついた <b>浜10</b> を。</p>
         </li>
         <li>
-          <div class="shot"><div class="todo"><span><b>M-03</b>行き先・時間帯・天気・車両を選ぶ画面。「出発」に矢印</span></div></div>
-          <h3>行き先と時間帯を決めて、出発</h3>
-          <p><b>行き先</b>・<b>時間帯</b>・<b>天気</b>・<b>車両</b> を選んで <b>出発</b>。はじめは昼・晴れがおすすめです。</p>
+          <div class="shot"><img src="/bus/img/manual/m03.jpg?v=20261228a" alt="行き先・時間帯・天気を選ぶ画面" loading="lazy" width="1280" height="720"></div>
+          <h3>行き先と時間帯を決める</h3>
+          <p>① 行き先（<b>反対の方面にする</b>）・② 時間帯・③ 天気を選んで <b>次へ</b>。はじめは昼・晴れがおすすめです。</p>
         </li>
         <li>
-          <div class="shot"><div class="todo"><span><b>M-04</b>始発の停留所。画面の下の「発車できます」に丸</span></div></div>
+          <div class="shot"><img src="/bus/img/manual/m03b.jpg?v=20261228a" alt="車両を選ぶ画面。右下に「出発」" loading="lazy" width="1280" height="720"></div>
+          <h3>車両を選んで、出発</h3>
+          <p><kbd>←</kbd><kbd>→</kbd> でバスを選んで <b>出発</b>。1台目と 2台目の 2 台があります。</p>
+        </li>
+        <li>
+          <div class="shot"><img src="/bus/img/manual/m04.jpg?v=20261228a" alt="始発の停留所。画面の上に「発車できます」" loading="lazy" width="1280" height="720"></div>
           <h3>発車する</h3>
-          <p>発車時刻になったら <kbd>F</kbd> で扉を閉め、<kbd>D</kbd> で右ウィンカー。<kbd>W</kbd> でゆっくり発進します。走り出したら <kbd>B</kbd> で次の停留所の放送を流します。</p>
+          <p>お客さまが乗り終わり、<b>発車できます</b> と出たら <kbd>F</kbd> で扉を閉め、<kbd>D</kbd> で右ウィンカー。<kbd>W</kbd> でゆっくり発進します。走り出したら <kbd>B</kbd> で次の停留所の放送を流します。</p>
         </li>
         <li>
-          <div class="shot"><div class="todo"><span><b>M-05</b>停留所に寄せたところ。標識の下の黄色い印に矢印</span></div></div>
+          <div class="shot"><img src="/bus/img/manual/m05.jpg?v=20261228a" alt="停留所の手前。路面のうすい黄色の所が止まる場所" loading="lazy" width="1280" height="720"></div>
           <h3>停留所に止めて、扉を開ける</h3>
-          <p>手前で <kbd>A</kbd>（左ウィンカー）。縁石に寄せて、前の扉を標識の下の <b>黄色い印</b> に合わせて止めます。止まったら <kbd>F</kbd> で扉を開けます。</p>
+          <p>手前で <kbd>A</kbd>（左ウィンカー）。路面が <b>うすい黄色</b> の所が止まる場所です。縁石に寄せて止まったら、<kbd>F</kbd> で扉を開けます。</p>
         </li>
         <li>
-          <div class="shot"><div class="todo"><span><b>M-06</b>終点で「おつかれさまでした。このあとは？」が出たところ</span></div></div>
+          <div class="shot"><img src="/bus/img/manual/m06.jpg?v=20261228a" alt="終点で出る結果の画面" loading="lazy" width="1280" height="720"></div>
           <h3>終点まで走る</h3>
-          <p>これを繰り返して終点へ。全員が降りたら扉を閉めて、<b>ここで終わる</b> を選ぶと結果が出ます。</p>
+          <p>これを繰り返して終点へ。終点で扉を開けると、結果が出ます。</p>
         </li>
       </ol>
       <p class="hint"><b>道が分からないときは</b>　曲がる交差点の手前で、画面の案内と路面の矢印が出ます。設定の「<b>進路案内（路面の矢印）</b>」を <b>常に</b> にすると、ずっと出たままになります。</p>
@@ -102,21 +105,22 @@
     <!-- 2 -->
     <div class="chap" id="screen">
       <h2>2. 運転席の画面の見かた</h2>
-      <div class="shot"><div class="todo"><span><b>M-07</b>走っているときの運転席の画面。次の停留所・制限速度・ギア・ミラーに番号</span></div></div>
+      <div class="shot"><img src="/bus/img/manual/m07.jpg?v=20261228a" alt="走っているときの運転席の画面。6 つの表示に番号" loading="lazy" width="1280" height="720"></div>
       <div class="keys">
-        <div class="key"><b>次の停留所</b><span>名前と、あと何 m か。乗る人・降りる人がいないときは「通過できます」と出ます</span></div>
-        <div class="key"><b>発車時刻</b><span>停留所で、時刻より前に出ると <b>早発</b> になります。待つあいだは早送りが使えます</span></div>
-        <div class="key"><b>制限速度</b><span>いまの道の制限。超えると「速度超過」と出ます</span></div>
-        <div class="key"><b>曲がる案内</b><span>この先の左折・右折と、車線を変える所</span></div>
-        <div class="key"><b>ギア</b><span>R・N・D。バックは、止まってから R に入れます</span></div>
-        <div class="key"><b>ミラー</b><span>左右のサイドミラー。寄せるとき・発車するときに</span></div>
+        <div class="key"><b>① 時計と次の停留所</b><span>名前と、あと何 m か。「乗る人・降りる人なし：通過できます」と出たら、止まらずに通れます</span></div>
+        <div class="key"><b>② 曲がる案内</b><span>この先の左折・右折。車線を変える所も、ここに出ます</span></div>
+        <div class="key"><b>③ 制限速度</b><span>いまの道の制限。超えると「速度超過」と出ます</span></div>
+        <div class="key"><b>④ 速度・ギア・扉</b><span>ギアは R・N・D。バックは、止まってから R に入れます</span></div>
+        <div class="key"><b>⑤ ミラー</b><span>左右のサイドミラー。寄せるとき・発車するときに</span></div>
+        <div class="key"><b>⑥ とまります</b><span>次の停留所で降りるお客さまがいると、点きます</span></div>
       </div>
+      <p>停留所に止まっているあいだは、①に <b>発車時刻</b>（○分発）が出ます。時刻より前に出ると <b>早発</b> です。待つあいだは <kbd>Tab</kbd> を押していると早送りになります。</p>
     </div>
 
     <!-- 3 -->
     <div class="chap" id="keys">
       <h2>3. 操作の一覧</h2>
-      <p>はじめの割り当てです。<kbd>F1</kbd> の画面で、すべて変えられます。ゲームパッドは Xbox コントローラーの表記です。</p>
+      <p>はじめの割り当てです。<kbd>F1</kbd> の画面で変えられます。ゲームパッドは Xbox コントローラーの表記です。</p>
       <div class="keys k3">
         <div class="key"><b>アクセル・ブレーキ</b><span><kbd>W</kbd>・<kbd>S</kbd></span><span>RT・LT</span></div>
         <div class="key"><b>ハンドル</b><span>マウスを左右（<kbd>←</kbd><kbd>→</kbd> でも）</span><span>左スティック</span></div>
@@ -126,7 +130,7 @@
         <div class="key"><b>ギア</b><span><kbd>E</kbd>（D のほうへ）・<kbd>Q</kbd>（R のほうへ）</span><span>十字キー ↑・↓</span></div>
         <div class="key"><b>視点を変える</b><span><kbd>C</kbd></span><span>Y</span></div>
         <div class="key"><b>左右を見る</b><span><kbd>Z</kbd>（左）・<kbd>N</kbd>（右）</span><span>—</span></div>
-        <div class="key"><b>ポーズ</b><span><kbd>Esc</kbd></span><span>スタート</span></div>
+        <div class="key"><b>ポーズ</b><span><kbd>Esc</kbd></span><span>メニュー（スタート）</span></div>
       </div>
       <details class="more">
         <summary>くわしく：そのほかの操作</summary>
@@ -134,17 +138,20 @@
           <div class="key"><b>クラクション</b><span><kbd>Space</kbd></span><span>左スティックを押しこむ</span></div>
           <div class="key"><b>ワイパー</b><span><kbd>P</kbd>（押すたびに切りかわる）</span><span>—</span></div>
           <div class="key"><b>ハザード</b><span><kbd>K</kbd></span><span>—</span></div>
-          <div class="key"><b>中の扉だけ</b><span><kbd>R</kbd></span><span>右スティック ←</span></div>
           <div class="key"><b>ブレーキホールド</b><span><kbd>H</kbd></span><span>右スティック →</span></div>
           <div class="key"><b>排気ブレーキ</b><span><kbd>J</kbd></span><span>右スティック ↓</span></div>
           <div class="key"><b>早送り（停留所で待つとき）</b><span><kbd>Tab</kbd></span><span>右スティックを押しこむ</span></div>
           <div class="key"><b>ミラーを見る</b><span><kbd>M</kbd></span><span>十字キー ←・→</span></div>
+          <div class="key"><b>首を振る</b><span>マウスの右ボタンを押しながら左右</span><span>—</span></div>
           <div class="key"><b>進路案内の切りかえ</b><span><kbd>G</kbd></span><span>X</span></div>
           <div class="key"><b>ハンドルを真ん中へ</b><span><kbd>X</kbd>・マウスの中ボタン</span><span>—</span></div>
-          <div class="key"><b>やり直す</b><span><kbd>Backspace</kbd></span><span>バック</span></div>
+          <div class="key"><b>スタートに戻す</b><span><kbd>Backspace</kbd></span><span>ビュー</span></div>
+          <div class="key"><b>クラッチ（マニュアル）</b><span><kbd>Shift</kbd>（押している間）</span><span>—</span></div>
+          <div class="key"><b>エンジンをかける（マニュアル）</b><span><kbd>I</kbd></span><span>—</span></div>
         </div>
         <ul>
           <li>「—」の操作は、<kbd>F1</kbd> の画面で好きなボタンに割り当てられます。</li>
+          <li>ハンドルコントローラーの割り当ては、<kbd>F1</kbd> の画面の右の列で見られます。</li>
         </ul>
       </details>
     </div>
@@ -152,21 +159,26 @@
     <!-- 4 -->
     <div class="chap" id="wheel">
       <h2>4. ハンドルコントローラー</h2>
-      <div class="shot"><div class="todo"><span><b>M-08</b>設定の「ハンドル」の頁。「ハンコンをかんたん設定」に丸</span></div></div>
-      <p>設定の <b>ハンコンをかんたん設定</b> を選び、画面の案内どおりにハンドルを回し、ペダルを踏むだけで設定できます。</p>
-      <p>回る角度は、ハンドルコントローラー側のソフトで決めた角度と、設定の「<b>ハンコン　回る角度</b>」を同じにしてください。</p>
+      <div class="shot"><img src="/bus/img/manual/m08.jpg?v=20261228a" alt="設定の「ハンドル」の頁。いちばん上に「ハンコンをかんたん設定」" loading="lazy" width="1280" height="720"></div>
+      <p>はじめてつなぐと「<b>かんたん設定をしますか？</b>」と出ます。<b>する</b> を選び、画面の案内どおりにハンドルを大きく回し、ペダルを深く踏み、ボタンを押すだけです。途中で OK が出たら、そこで止めてかまいません。</p>
+      <p>あとからやり直すときは、設定の <b>ハンドル</b> の頁の <b>ハンコンをかんたん設定</b> → <b>始める</b>。</p>
+      <div class="keys">
+        <div class="key"><b>回る角度（端から端）</b><span>ハンドルコントローラー側のソフトで決めた角度と、同じにしてください</span></div>
+        <div class="key"><b>アクセル・ブレーキ・クラッチの向き</b><span>踏んでいないのに効くときは、<b>反転</b> に切りかえます</span></div>
+        <div class="key"><b>手ごたえ</b><span>入・切と、強さを変えられます</span></div>
+      </div>
     </div>
 
     <!-- 5 -->
     <div class="chap" id="score">
       <h2>5. 結果と採点</h2>
-      <div class="shot"><div class="todo"><span><b>M-09</b>結果の画面。総合と 4 つの行</span></div></div>
-      <p>終点に着くと、4 つをそれぞれ <b>S〜C</b> で付け、<b>総合</b> を出します。行を選ぶと、内訳が見られます。</p>
+      <div class="shot"><img src="/bus/img/manual/m09.jpg?v=20261228a" alt="結果の画面。総合と 4 つの行" loading="lazy" width="1280" height="720"></div>
+      <p>終点に着くと、4 つをそれぞれ <b>S〜C</b> で付け、<b>総合</b> を出します。行を選んで <kbd>Enter</kbd> を押すと、内訳が見られます。</p>
       <div class="keys">
-        <div class="key"><b>停車</b><span>停留所ごとの停め方。縁石との間と、前の扉の位置。早発と通過は減点</span></div>
-        <div class="key"><b>速度</b><span>制限速度を超えた道のり。信号無視・接触なども、ここで数えます</span></div>
-        <div class="key"><b>放送</b><span>ウィンカーと車内放送を、出すべき場面で出せた数</span></div>
-        <div class="key"><b>乗り心地</b><span>急発進・急ブレーキの回数。お客さまが乗っているときは重く数えます</span></div>
+        <div class="key"><b>① 停車</b><span>停留所ごとの停め方。縁石との間と、前の扉の位置。早発と通過は減点</span></div>
+        <div class="key"><b>② 速度</b><span>制限速度を超えた道のり。信号無視・接触なども、ここで数えます</span></div>
+        <div class="key"><b>③ 放送</b><span>ウィンカーと車内放送を、出すべき場面で出せた数</span></div>
+        <div class="key"><b>④ 乗り心地</b><span>急発進・急ブレーキの回数。お客さまが乗っているときは重く数えます</span></div>
       </div>
       <p>いちばんよかった結果は、行き先を選ぶ画面に <b>ベスト</b> として残ります。</p>
     </div>
@@ -174,26 +186,26 @@
     <!-- 6 -->
     <div class="chap" id="weather">
       <h2>6. 時間帯と天気</h2>
-      <div class="shot"><div class="todo"><span><b>M-10</b>雨の夜の運転席。ワイパーが動いている</span></div></div>
+      <div class="shot"><img src="/bus/img/manual/m10.jpg?v=20261228a" alt="雨の夜の運転席。ワイパーが動いている" loading="lazy" width="1280" height="720"></div>
       <div class="keys">
         <div class="key"><b>時間帯</b><span>朝・昼・夕方・夜</span></div>
         <div class="key"><b>天気</b><span>晴れ・雨・雪。雨と雪は道がすべり、止まるまでが長くなります</span></div>
       </div>
-      <p>雨と雪の日は、<kbd>P</kbd> でワイパーを動かせます。早めのブレーキを。</p>
+      <p>雨と雪の日は、<kbd>P</kbd> でワイパーを動かせます（押すたびに 間欠・ゆっくり・速い・切）。早めのブレーキを。</p>
     </div>
 
     <!-- 7 -->
     <div class="chap" id="company">
       <h2>7. バス会社</h2>
-      <div class="shot"><div class="todo"><span><b>M-11</b>バス会社の画面。マークと塗装を選んでいるところ</span></div></div>
-      <p>タイトルの <b>バス会社</b> で、<b>局のマーク</b>・<b>塗装</b>・<b>塗装の色</b> を決められます。決めた見た目で、路線を走ります。</p>
+      <div class="shot"><img src="/bus/img/manual/m11.jpg?v=20261228a" alt="バス会社の画面。局のマーク・塗装・塗装の色" loading="lazy" width="1280" height="720"></div>
+      <p>タイトルの <b>バス会社</b> で、1 局のマーク・2 塗装・3 塗装の色を選んで <b>決める</b>。決めた見た目で、路線を走ります。</p>
     </div>
 
     <!-- 8 -->
     <div class="chap" id="settings">
       <h2>8. 設定とポーズ</h2>
-      <div class="shot"><div class="todo"><span><b>M-12</b>設定の画面。上の札（運転・扉・放送・視点／画面・表示／ハンドル／音）に丸</span></div></div>
-      <p>設定は、タイトルの <b>設定</b> と、運転中の <kbd>F1</kbd> から開けます。閉じると保存されます。</p>
+      <div class="shot"><img src="/bus/img/manual/m12.jpg?v=20261228a" alt="設定の画面。上に 6 つの頁の札" loading="lazy" width="1280" height="720"></div>
+      <p>設定は、タイトルの <b>設定</b> と、運転中の <kbd>F1</kbd> から開けます。上の札（<b>運転</b>・<b>変速</b>・<b>扉・放送・視点</b>・<b>画面・表示</b>・<b>ハンドル</b>・<b>音</b>）で頁を替えます。</p>
       <div class="keys">
         <div class="key"><b>ハンドルの操作</b><span>マウス／キー（←→）だけ。マウスの感度も変えられます</span></div>
         <div class="key"><b>進路案内（路面の矢印）</b><span>常に／曲がるときだけ／出さない</span></div>
@@ -201,28 +213,67 @@
         <div class="key"><b>車内放送の字幕</b><span>放送の文を画面に出します</span></div>
         <div class="key"><b>行先表示</b><span>LED／幕</span></div>
         <div class="key"><b>画面モード・解像度</b><span>フルスクリーン／ウィンドウ、垂直同期、フレームレートの上限</span></div>
-        <div class="key"><b>音量</b><span>全体と、種類ごと</span></div>
+        <div class="key"><b>音量</b><span>全体と、エンジン・車内放送・効果音・まわりの音</span></div>
       </div>
-      <p>運転中に <kbd>Esc</kbd> を押すとポーズ。<b>再開</b>・<b>始発からやり直す</b>・<b>設定</b>・<b>タイトルへ戻る</b> が選べます。</p>
+      <p>運転中に <kbd>Esc</kbd> を押すとポーズ。<b>再開</b>・<b>始発からやり直す</b>・<b>設定</b>・<b>タイトルへ戻る</b>・<b>ゲームを終了</b> が選べます。</p>
     </div>
 
     <!-- 9 -->
-    <div class="chap" id="trouble">
-      <h2>9. 困ったときは</h2>
+    <div class="chap" id="manual">
+      <h2>9. マニュアル運転</h2>
+      <div class="shot"><img src="/bus/img/manual/m13.jpg?v=20261228a" alt="設定の「変速」の頁。「変速の方式」の行" loading="lazy" width="1280" height="720"></div>
+      <p>設定の <b>変速</b> の頁の「<b>変速の方式</b>」で選びます。どちらのバスでも使えます。</p>
       <div class="keys">
-        <div class="key"><b>バックできない</b><span>完全に止まってから、<kbd>Q</kbd> を 2 回押して <b>R</b> に入れます</span></div>
-        <div class="key"><b>道をまちがえた・動けない</b><span><kbd>Backspace</kbd> でやり直せます</span></div>
-        <div class="key"><b>ハンドルコントローラーが動かない</b><span>設定の <b>ハンコンをかんたん設定</b> を、もう一度お試しください</span></div>
-        <div class="key"><b>画面が重い</b><span>設定の <b>解像度</b> を下げるか、<b>フレームレートの上限</b> を決めてください</span></div>
-        <div class="key" id="refund"><b>返金</b><span>お支払いは Steam を通じて行われます。返金のご依頼は <a href="https://help.steampowered.com/" target="_blank" rel="noopener">Steam サポート</a> へお願いします</span></div>
+        <div class="key"><b>オートマ</b><span>ギアは R・N・D だけ。はじめはこれです</span></div>
+        <div class="key"><b>マニュアル（クラッチは自動）</b><span>ギアだけ自分で変えます。エンストしません</span></div>
+        <div class="key"><b>マニュアル（クラッチも自分で）</b><span>クラッチとギアを自分で。つなぎ方が悪いとエンストします</span></div>
       </div>
-      <!-- ボタンの名前（取扱説明書・お問い合わせ）は、ゲームの実装が決まってから合わせる -->
-      <p>解決しないときは、<a href="/bus/contact/">お問い合わせ</a>からご連絡ください。このページとお問い合わせは、ゲームの設定の <b>取扱説明書</b>・<b>お問い合わせ</b> からも開けます。</p>
+
+      <h3>走り方（クラッチも自分で）</h3>
+      <div class="shot"><img src="/bus/img/manual/m14.jpg?v=20261228a" alt="マニュアルで走っている運転席。右下にギアの段、その左に回転計" loading="lazy" width="1280" height="720"></div>
+      <div class="keys">
+        <div class="key"><b>発進</b><span>クラッチを踏む（<kbd>Shift</kbd> を押したまま）→ <kbd>E</kbd> で 1 速 → アクセルを少し踏みながら、クラッチをゆっくりつなぐ（<kbd>Shift</kbd> を離す）</span></div>
+        <div class="key"><b>変速</b><span>クラッチを踏んで、<kbd>E</kbd> で上の段・<kbd>Q</kbd> で下の段。1〜5 速。回転計を見ながら</span></div>
+        <div class="key"><b>止まる</b><span>止まる前にクラッチを踏むか、N にします。つないだまま止まるとエンストします</span></div>
+        <div class="key"><b>バック</b><span>止まってから、<kbd>Q</kbd> で N の先の R へ</span></div>
+      </div>
+      <p><b>クラッチは自動</b> のときは、クラッチの操作は要りません。<kbd>E</kbd>・<kbd>Q</kbd> で段を変えるだけです。</p>
+
+      <h3>エンストしたとき</h3>
+      <div class="shot"><img src="/bus/img/manual/m15.jpg?v=20261228a" alt="エンストの表示。「I キーでエンジンをかける」" loading="lazy" width="1280" height="720"></div>
+      <p>クラッチを踏むか N にしてから、<kbd>I</kbd> でエンジンをかけ直します（ハンドルコントローラーは、はじめはダイヤルを右）。</p>
+
+      <h3>ハンドルコントローラーで</h3>
+      <div class="shot"><img src="/bus/img/manual/m16.jpg?v=20261228a" alt="ハンコンをかんたん設定の、クラッチの手順" loading="lazy" width="1280" height="720"></div>
+      <p><b>ハンコンをかんたん設定</b> で、クラッチのペダルとシフターも設定できます。H シフターは、レバーを入れた所がそのままギアの段になります。クラッチの無いハンドルコントローラーは <b>とばす</b> を選び、<b>マニュアル（クラッチは自動）</b> でどうぞ。</p>
+      <details class="more">
+        <summary>くわしく：キーボード・ゲームパッドで遊ぶとき</summary>
+        <ul>
+          <li>キーボードのクラッチ（<kbd>Shift</kbd>）は、離すと少し時間をかけてつながります。</li>
+          <li>ゲームパッドは、はじめはクラッチとエンジンをかけるボタンが割り当てられていません。<b>マニュアル（クラッチは自動）</b> なら、十字キー ↑・↓ だけで遊べます。<b>クラッチも自分で</b> のときは、<kbd>F1</kbd> の <b>変速</b> の頁で割り当ててください。</li>
+          <li>設定の「<b>エンスト（クラッチも自分でのとき）</b>」を切ると、エンストしなくなります。</li>
+        </ul>
+      </details>
     </div>
 
     <!-- 10 -->
+    <div class="chap" id="trouble">
+      <h2>10. 困ったときは</h2>
+      <div class="keys">
+        <div class="key"><b>バックできない</b><span>完全に止まってから、<kbd>Q</kbd> を 2 回押して <b>R</b> に入れます</span></div>
+        <div class="key"><b>道をまちがえた</b><span>経路にもどってください。離れすぎると、交差点の手前に自動でもどります</span></div>
+        <div class="key"><b>動けなくなった</b><span><kbd>Backspace</kbd> で、最初の停留所からやり直せます</span></div>
+        <div class="key"><b>エンジンが止まった（マニュアル）</b><span>クラッチを踏むか N にして、<kbd>I</kbd> でかけ直します</span></div>
+        <div class="key"><b>ハンドルコントローラーが動かない・ペダルが逆</b><span>設定の <b>ハンコンをかんたん設定</b> を、もう一度お試しください</span></div>
+        <div class="key"><b>画面が重い</b><span>設定の <b>解像度</b> を下げるか、<b>フレームレートの上限</b> を決めてください</span></div>
+        <div class="key" id="refund"><b>返金</b><span>お支払いは Steam を通じて行われます。返金のご依頼は <a href="https://help.steampowered.com/" target="_blank" rel="noopener">Steam サポート</a> へお願いします</span></div>
+      </div>
+      <p>解決しないときは、<a href="/bus/contact/">お問い合わせ</a>からご連絡ください。このページとお問い合わせは、ゲームの設定の <b>取扱説明書</b>・<b>お問い合わせ</b> からも開けます。</p>
+    </div>
+
+    <!-- 11 -->
     <div class="chap" id="streaming">
-      <h2>10. 配信・実況ガイドライン</h2>
+      <h2>11. 配信・実況ガイドライン</h2>
       <p>本作の<b>動画配信・実況・切り抜き・収益化は、すべて事前の許諾なしでご利用いただけます</b>。個人・法人を問わず、このガイドラインの範囲で自由に発信してください。</p>
 
       <h3>自由に行っていただけること</h3>
