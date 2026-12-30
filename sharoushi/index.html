@@ -312,10 +312,26 @@
   .d-list p:not(.d-lbl){display:flex;gap:8px;border-top:1px solid var(--line);padding-top:6px}
   .d-list .d-lbl+p{border-top:0;padding-top:0}
   .d-btn{margin-top:auto !important;text-align:center;background:var(--navy-deep);color:#fff;font-weight:700;font-size:13.5px;border-radius:10px;padding:10px}
+  /* くらべる表 */
+  .cmp-h{margin:34px 0 12px;font-size:18px}
+  .cmp-box{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+  .cmp{border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;line-height:1.6}
+  .cmp th,.cmp td{padding:12px 14px;text-align:left;vertical-align:top;border-top:1px solid var(--line)}
+  .cmp thead th{border-top:0;font-family:var(--display);font-size:13.5px;color:var(--sub);white-space:nowrap}
+  .cmp tbody th{font-weight:700;width:30%}
+  .cmp td{color:var(--sub);width:35%}
+  .cmp .us{background:var(--chip);color:var(--ink)}
+  .cmp thead .us{color:var(--navy);font-size:15px}
+  .cmp .yes{font-family:var(--num);font-size:18px;color:var(--navy);margin-right:6px}
   /* スマホの下に固定するボタン */
   .dock{display:none}
   @media (max-width:759px){
     .dock{display:block;position:fixed;left:0;right:0;bottom:0;z-index:11;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--paper) 94%,transparent);border-top:1px solid var(--line)}
+    .cmp{font-size:12.5px}
+    .cmp th,.cmp td{padding:10px 8px}
+    .cmp thead th{white-space:normal;font-size:12.5px}
+    .cmp thead .us{font-size:13px}
+    .cmp tbody th{width:27%}
     .dock a{display:block;text-align:center;text-decoration:none;font-family:var(--display);font-weight:900;font-size:16px;color:var(--on-navy);background:var(--navy-deep);border-radius:999px;padding:12px}
     .dock small{font-weight:700;font-size:12px;opacity:.85;margin-left:6px}
     body{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
@@ -549,7 +565,45 @@
   </div>
 </section>
 
-<section id="flow">
+<section id="compare">
+  <div class="wrap">
+    <p class="eyebrow">ほかの勉強法とくらべる</p>
+    <h2>社労士勉強くんは、<br>ここがちがいます。</h2>
+
+    <h3 class="cmp-h">ほかの一問一答アプリと</h3>
+    <div class="cmp-box">
+      <table class="cmp">
+        <thead><tr><th></th><th class="us">社労士勉強くん</th><th>ほかの一問一答アプリ</th></tr></thead>
+        <tbody>
+          <tr><th>最初にレベル判定がある</th><td class="us"><b class="yes">○</b></td><td>調べた10本では記載なし</td></tr>
+          <tr><th>いまの実力に合った難しさの問題が出る</th><td class="us"><b class="yes">○</b></td><td>復習の時期や弱点から選ぶ方式が中心</td></tr>
+          <tr><th>科目ごとの実力がランクで見える</th><td class="us"><b class="yes">○</b>F〜Aの6段階</td><td>正答率・到達度の表示が中心</td></tr>
+          <tr><th>無料で毎日解ける</th><td class="us"><b class="yes">○</b>1日6問・期限なし</td><td>アプリによる</td></tr>
+          <tr><th>アプリの中でニュースも読める</th><td class="us"><b class="yes">○</b></td><td>調べた10本では記載なし</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">当社調べ（2026年12月30日時点）。社労士試験向けの一問一答・問題集アプリ10本について、各社のストアの説明文と公式サイトの記載を確認したものです。</p>
+
+    <h3 class="cmp-h">通信講座と</h3>
+    <div class="cmp-box">
+      <table class="cmp">
+        <thead><tr><th></th><th class="us">社労士勉強くん</th><th>通信講座（総合コース）</th></tr></thead>
+        <tbody>
+          <tr><th>料金</th><td class="us">1ヶ月 2,980円<br>1年使っても 19,800円</td><td>4万円台〜20万円超</td></tr>
+          <tr><th>払い方</th><td class="us">1ヶ月・3ヶ月・1年から選べる</td><td>コースを一括で買う形</td></tr>
+          <tr><th>やめたくなったら</th><td class="us">いつでも解約できます。次の更新から料金はかかりません</td><td>解約に手数料がかかる講座や、始めた後は解約できない講座があります</td></tr>
+          <tr><th>無料で試せる範囲</th><td class="us">毎日6問・期限なし</td><td>体験講義や試用版など</td></tr>
+          <tr><th>問題演習</th><td class="us">約8,600問がすべて入っています</td><td>コースによっては問題集が別売り</td></tr>
+          <tr><th>講義・テキスト</th><td class="us">ありません（問題を解いて覚えるアプリです）</td><td>あります</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine">当社調べ（2026年12月30日時点）。通信講座は、8社の公式サイトに掲載された2027年試験向けの総合コースの料金と規約を確認したものです。価格は税込で、割引やキャンペーンにより変わります。通信講座は講義とテキストで学ぶもので、このアプリとは内容が異なります。</p>
+  </div>
+</section>
+
+<section class="wash" id="flow">
   <div class="wrap">
     <p class="eyebrow">使いかた</p>
     <h2>はじめての日の流れ</h2>
@@ -562,7 +616,7 @@
   </div>
 </section>
 
-<section class="wash" id="contents">
+<section id="contents">
   <div class="wrap">
     <p class="eyebrow">収録内容</p>
     <h2>9科目・約8,600問</h2>
@@ -581,7 +635,7 @@
   </div>
 </section>
 
-<section id="price">
+<section class="wash" id="price">
   <div class="wrap">
     <p class="eyebrow">料金</p>
     <h2>無料で、毎日6問。</h2>
@@ -623,7 +677,7 @@
   </div>
 </section>
 
-<section class="wash" id="source">
+<section id="source">
   <div class="wrap">
     <p class="eyebrow">出典</p>
     <h2>公的な一次情報から作っています</h2>
@@ -637,7 +691,7 @@
   </div>
 </section>
 
-<section id="faq">
+<section class="wash" id="faq">
   <div class="wrap">
     <p class="eyebrow">よくある質問</p>
     <h2>FAQ</h2>
