@@ -314,24 +314,33 @@
   .d-btn{margin-top:auto !important;text-align:center;background:var(--navy-deep);color:#fff;font-weight:700;font-size:13.5px;border-radius:10px;padding:10px}
   /* くらべる表 */
   .cmp-h{margin:34px 0 12px;font-size:18px}
-  .cmp-box{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+  .cmp-box{border:2px solid #b3bfd6;border-radius:14px;background:var(--paper);overflow:hidden}
   .cmp{border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px;line-height:1.6}
-  .cmp th,.cmp td{padding:12px 14px;text-align:left;vertical-align:top;border-top:1px solid var(--line)}
-  .cmp thead th{border-top:0;font-family:var(--display);font-size:13.5px;color:var(--sub);white-space:nowrap}
-  .cmp tbody th{font-weight:700;width:30%}
-  .cmp td{color:var(--sub);width:35%}
-  .cmp .us{background:var(--chip);color:var(--ink)}
-  .cmp thead .us{color:var(--navy);font-size:15px}
-  .cmp .yes{font-family:var(--num);font-size:18px;color:var(--navy);margin-right:6px}
+  .cmp th,.cmp td{padding:12px 14px;text-align:left;vertical-align:middle;border-top:1.5px solid #c3cde0;border-left:1.5px solid #c3cde0}
+  .cmp tr>*:first-child{border-left:0}
+  .cmp thead th{border-top:0;background:#e9eef7;font-family:var(--display);font-size:13.5px;color:var(--ink);text-align:center}
+  .cmp tbody th{font-weight:700;width:30%;background:#f6f8fc}
+  .cmp td{color:var(--ink);width:35%}
+  .cmp .us{background:#dbe6fb}
+  .cmp thead .us{background:var(--navy-deep);color:#fff;font-size:15px}
+  .cmp td:has(.mk){text-align:center}
+  .mk{display:block;font-style:normal;font-family:var(--display);font-weight:900;font-size:30px;line-height:1.15}
+  .mk.o{color:var(--navy)}
+  .mk.t{color:#c98a00}
+  .mk.x{color:#c2455a}
+  .cmp td small{display:block;font-size:12.5px;color:var(--sub);line-height:1.5;margin-top:2px}
+  .cmp .us small{color:var(--ink);font-weight:700}
   /* スマホの下に固定するボタン */
   .dock{display:none}
   @media (max-width:759px){
     .dock{display:block;position:fixed;left:0;right:0;bottom:0;z-index:11;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--paper) 94%,transparent);border-top:1px solid var(--line)}
     .cmp{font-size:12.5px}
     .cmp th,.cmp td{padding:10px 8px}
-    .cmp thead th{white-space:normal;font-size:12.5px}
+    .cmp thead th{font-size:12.5px}
     .cmp thead .us{font-size:13px}
-    .cmp tbody th{width:27%}
+    .cmp tbody th{width:28%}
+    .mk{font-size:26px}
+    .cmp td small{font-size:11.5px}
     .dock a{display:block;text-align:center;text-decoration:none;font-family:var(--display);font-weight:900;font-size:16px;color:var(--on-navy);background:var(--navy-deep);border-radius:999px;padding:12px}
     .dock small{font-weight:700;font-size:12px;opacity:.85;margin-left:6px}
     body{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
@@ -575,15 +584,15 @@
       <table class="cmp">
         <thead><tr><th></th><th class="us">社労士勉強くん</th><th>ほかの一問一答アプリ</th></tr></thead>
         <tbody>
-          <tr><th>最初にレベル判定がある</th><td class="us"><b class="yes">○</b></td><td>調べた10本では記載なし</td></tr>
-          <tr><th>いまの実力に合った難しさの問題が出る</th><td class="us"><b class="yes">○</b></td><td>復習の時期や弱点から選ぶ方式が中心</td></tr>
-          <tr><th>科目ごとの実力がランクで見える</th><td class="us"><b class="yes">○</b>F〜Aの6段階</td><td>正答率・到達度の表示が中心</td></tr>
-          <tr><th>無料で毎日解ける</th><td class="us"><b class="yes">○</b>1日6問・期限なし</td><td>アプリによる</td></tr>
-          <tr><th>アプリの中でニュースも読める</th><td class="us"><b class="yes">○</b></td><td>調べた10本では記載なし</td></tr>
+          <tr><th>最初にレベル判定がある</th><td class="us"><i class="mk o">○</i></td><td><i class="mk x">×</i><small>記載なし</small></td></tr>
+          <tr><th>いまの実力に合った難しさの問題が出る</th><td class="us"><i class="mk o">○</i></td><td><i class="mk t">△</i><small>復習の時期や弱点から選ぶ方式が中心</small></td></tr>
+          <tr><th>科目ごとの実力がランクで見える</th><td class="us"><i class="mk o">○</i><small>F〜Aの6段階</small></td><td><i class="mk t">△</i><small>正答率・到達度の表示が中心</small></td></tr>
+          <tr><th>無料で毎日解ける</th><td class="us"><i class="mk o">○</i><small>1日6問・期限なし</small></td><td><i class="mk t">△</i><small>アプリによる</small></td></tr>
+          <tr><th>アプリの中でニュースも読める</th><td class="us"><i class="mk o">○</i></td><td><i class="mk x">×</i><small>記載なし</small></td></tr>
         </tbody>
       </table>
     </div>
-    <p class="fine">当社調べ（2026年12月30日時点）。社労士試験向けの一問一答・問題集アプリ10本について、各社のストアの説明文と公式サイトの記載を確認したものです。</p>
+    <p class="fine">当社調べ（2026年12月30日時点）。社労士試験向けの一問一答・問題集アプリ10本について、各社のストアの説明文と公式サイトの記載を確認したものです。×は記載が見当たらなかった項目、△は近い機能はあるが同じではない、またはアプリによって異なる項目です。</p>
 
     <h3 class="cmp-h">通信講座と</h3>
     <div class="cmp-box">
