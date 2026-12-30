@@ -281,6 +281,37 @@
   .rank-cap{font-family:var(--display);font-weight:700;font-size:13px;color:var(--sub);margin:28px 0 0}
   .rank-cap+.rank-table{margin-top:8px}
   .rk{padding:7px 14px}
+  /* ファーストビューの動く見本（スコアが伸びる） */
+  .demo{background:#f4f6fb;border-radius:29px;aspect-ratio:600/1180;padding:12px 14px;display:flex;flex-direction:column;gap:10px;overflow:hidden;color:var(--ink);line-height:1.5}
+  .demo p{margin:0}
+  .d-bar{display:flex;justify-content:space-between;align-items:center;font-family:var(--num);font-size:12px;font-weight:700;padding:2px 10px 0}
+  .d-bar i{width:22px;height:10px;border-radius:3px;background:var(--ok)}
+  .d-ttl{text-align:center;font-size:14px;font-weight:700}
+  .d-card{background:#fff;border-radius:14px;padding:14px 14px 16px;box-shadow:0 1px 0 var(--line)}
+  .d-ok{font-size:13px;display:flex;align-items:center;gap:6px}
+  .d-ok b{font-family:var(--num);font-size:17px}
+  .d-marks{margin-left:auto;display:flex;gap:4px}
+  .d-marks i,.d-list i{font-style:normal;color:var(--ok);font-weight:700}
+  .d-lbl{font-size:11.5px;color:var(--sub);margin-top:10px !important}
+  .d-score{display:flex;align-items:baseline;gap:8px}
+  .d-score .num{font-size:44px;line-height:1.1;color:var(--navy)}
+  .d-plus{font-family:var(--num);font-weight:700;font-size:20px;color:var(--ok)}
+  .d-bands{margin:8px 0 4px}
+  .d-bands .band{height:12px;border-radius:6px}
+  .d-lbls{font-size:12px}
+  .d-up{margin-top:12px !important;display:flex;align-items:center;justify-content:center;gap:8px;background:var(--marker);border-radius:12px;padding:8px 10px;font-family:var(--display);font-weight:900;transform-origin:50% 50%}
+  .d-up span{font-size:13px;margin-right:4px}
+  .d-up b{font-family:var(--num);font-size:20px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--sub)}
+  .d-up b.to{background:var(--navy-deep);color:#fff}
+  .d-up em{font-style:normal;color:var(--sub)}
+  .d-up.hide{opacity:0;transform:scale(.6)}
+  .d-up.pop{animation:pop .5s cubic-bezier(.2,1.6,.4,1) both}
+  @keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+  .d-plus.hide{opacity:0}
+  .d-list{padding-top:4px;font-size:12.5px;display:grid;gap:6px}
+  .d-list p:not(.d-lbl){display:flex;gap:8px;border-top:1px solid var(--line);padding-top:6px}
+  .d-list .d-lbl+p{border-top:0;padding-top:0}
+  .d-btn{margin-top:auto !important;text-align:center;background:var(--navy-deep);color:#fff;font-weight:700;font-size:13.5px;border-radius:10px;padding:10px}
   /* スマホの下に固定するボタン */
   .dock{display:none}
   @media (max-width:759px){
@@ -350,7 +381,32 @@
       <p class="note"><b>iPhone 版・Android 版 配信中</b></p>
     </div>
     </div>
-    <div class="phone"><img src="img/05_result.jpg" alt="3問を解いた結果の画面：スコアのバーが伸びている" width="600" height="1280"></div>
+    <div class="phone demo-phone" role="img" aria-label="3問を解いた結果のイメージ：スコアが伸びて、ランクが E から D に上がる">
+      <div class="demo" id="demo" aria-hidden="true">
+        <div class="d-bar"><span>9:41</span><i></i></div>
+        <p class="d-ttl">労基・安衛の結果</p>
+        <div class="d-card">
+          <p class="d-ok"><b>3 / 3</b> 問正解<span class="d-marks"><i>○</i><i>○</i><i>○</i></span></p>
+          <p class="d-lbl">スコア</p>
+          <p class="d-score"><span class="num" id="d-num">3,214</span><span class="d-plus" id="d-plus">+152</span></p>
+          <div class="bands d-bands">
+            <span class="band"><i style="--w:100%"></i></span>
+            <span class="band"><i id="d-e" style="--w:100%"></i></span>
+            <span class="band"><i id="d-d" style="--w:8%"></i></span>
+            <span class="band"></span><span class="band"></span><span class="band"></span>
+          </div>
+          <div class="band-lbl d-lbls"><span>F</span><span id="d-le">E</span><span id="d-ld" class="on">D</span><span>C</span><span>B</span><span>A</span></div>
+          <p class="d-up" id="d-up"><span>ランクアップ</span><b>E</b><em>→</em><b class="to">D</b></p>
+        </div>
+        <div class="d-card d-list">
+          <p class="d-lbl">このセットの問題</p>
+          <p><i>○</i>賃金の支払いの5原則</p>
+          <p><i>○</i>年次有給休暇の付与日数</p>
+          <p><i>○</i>健康診断の実施義務</p>
+        </div>
+        <p class="d-btn">次の3問へ</p>
+      </div>
+    </div>
   </div>
 </header>
 
@@ -380,12 +436,12 @@
     <div>
       <p class="rank-cap">ランクの目安</p>
       <div class="rank-table">
-        <div class="rk"><span class="l">A</span><p>細かい数字や例外まで</p><span class="r">8,000〜</span></div>
-        <div class="rk"><span class="l">B</span><p>本試験で差がつく論点</p><span class="r">6,400〜</span></div>
-        <div class="rk"><span class="l">C</span><p>よく出る論点を一通り</p><span class="r">4,800〜</span></div>
-        <div class="rk"><span class="l">D</span><p>頻出の基本を固める</p><span class="r">3,200〜</span></div>
-        <div class="rk"><span class="l">E</span><p>条文の骨組みをつかむ</p><span class="r">1,600〜</span></div>
         <div class="rk"><span class="l">F</span><p>まずはここから</p><span class="r">0〜</span></div>
+        <div class="rk"><span class="l">E</span><p>条文の骨組みをつかむ</p><span class="r">1,600〜</span></div>
+        <div class="rk"><span class="l">D</span><p>頻出の基本を固める</p><span class="r">3,200〜</span></div>
+        <div class="rk"><span class="l">C</span><p>よく出る論点を一通り</p><span class="r">4,800〜</span></div>
+        <div class="rk"><span class="l">B</span><p>本試験で差がつく論点</p><span class="r">6,400〜</span></div>
+        <div class="rk"><span class="l">A</span><p>細かい数字や例外まで</p><span class="r">8,000〜</span></div>
       </div>
     </div>
   </div>
@@ -614,12 +670,45 @@
       <a href="/tokusho/">特定商取引法に基づく表記</a>
       <a href="/">合同会社たでぃまる</a>
     </div>
-    <p>© 合同会社たでぃまる　画面はすべて開発中のもので、表示している学習の記録は例です。内容は変更になる場合があります。</p>
+    <p>© 合同会社たでぃまる　画面はすべて開発中のもので、表示している学習の記録は例です。いちばん上の動く画面は、分かりやすくしたイメージです。内容は変更になる場合があります。</p>
   </div>
 </footer>
 
 <div class="dock"><a id="dock-go" href="#get">無料ではじめる<small>登録なし</small></a></div>
 
+<script>
+// ファーストビューの見本：スコアが数え上がり、バーが伸びて、ランクが上がる（くり返す）
+(function () {
+  var num = document.getElementById('d-num'); if (!num) return;
+  if (window.matchMedia('(prefers-reduced-motion:reduce)').matches) return; // 動きを減らす設定では、伸びた後の絵のまま
+  var plus = document.getElementById('d-plus'), up = document.getElementById('d-up');
+  var e = document.getElementById('d-e'), d = document.getElementById('d-d');
+  var le = document.getElementById('d-le'), ld = document.getElementById('d-ld');
+  var FROM = 3062, TO = 3214, BAND = 1600;
+  function draw(v) {
+    num.textContent = Math.round(v).toLocaleString('en-US');
+    e.style.setProperty('--w', Math.min(100, (v - BAND) / BAND * 100) + '%');
+    d.style.setProperty('--w', v >= 2 * BAND ? Math.max(8, (v - 2 * BAND) / BAND * 100) + '%' : '0%');
+    var isD = v >= 2 * BAND; ld.className = isD ? 'on' : ''; le.className = isD ? '' : 'on';
+  }
+  function run() {
+    draw(FROM); plus.classList.add('hide'); up.classList.remove('pop'); up.classList.add('hide');
+    var t0 = null;
+    setTimeout(function () {
+      plus.classList.remove('hide');
+      requestAnimationFrame(function step(t) {
+        if (!t0) t0 = t;
+        var k = Math.min(1, (t - t0) / 1500), ease = 1 - Math.pow(1 - k, 3);
+        draw(FROM + (TO - FROM) * ease);
+        if (k < 1) return requestAnimationFrame(step);
+        up.classList.remove('hide'); up.classList.add('pop');
+        setTimeout(run, 4200);
+      });
+    }, 900);
+  }
+  run();
+})();
+</script>
 <script>
 // スマホの下のボタン：機種に合ったストアへ直接送る（どちらでもなければ、ページ内のボタンへ）
 (function () {
