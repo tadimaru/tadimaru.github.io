@@ -301,7 +301,7 @@ main>*,.cover>*,.grid>*,.side>*,.series-grid>*{min-width:0}
 
 /* 目次のような番号つき一覧 */
 .toc{background:var(--sheet);border-radius:6px;padding:4px 22px;border:1px solid var(--line)}
-.toc a{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:baseline;padding:16px 0;text-decoration:none;border-top:1px dashed var(--line)}
+.toc a{display:grid;grid-template-columns:1fr;gap:6px 18px;align-items:baseline;padding:16px 0;text-decoration:none;border-top:1px dashed var(--line)}
 .toc a:first-child{border-top:0}
 .toc .no{font-family:var(--serif);font-size:24px;color:var(--rose);line-height:1;grid-row:span 2;font-variant-numeric:tabular-nums}
 .toc .t{font-family:var(--serif);font-weight:700;font-size:16px;line-height:1.6}
@@ -367,7 +367,7 @@ main>*,.cover>*,.grid>*,.side>*,.series-grid>*{min-width:0}
 .band.law .band-head{grid-row:1/span 3;text-align:left;margin:0;padding-top:8px}
 .band.law .band-head .orn{margin-left:0}
 .band.law>:not(.band-head){grid-column:2}
-.toc a{grid-template-columns:auto 1fr auto;padding:15px 0}
+.toc a{grid-template-columns:1fr auto;padding:15px 0}
 .toc .no{grid-row:auto}
 .grid,.series-grid{gap:34px 30px}
 }
@@ -529,7 +529,7 @@ function card(a, categories, { heading = 'h3', cls = 'card', excerpt = false } =
 
 // 目次のような番号つき一覧（法改正の帯・記事の下の「ほかの記事」）
 function tocRows(list) {
-  return `<div class="toc">${list.map((a, i) => `<a href="${BASE}${a.id}/"><span class="no">${pad2(i + 1)}</span><span class="t">${esc(a.title)}</span><time datetime="${isoDate(a.published_at)}">${fmtDot(a.published_at)}</time></a>`).join('')}</div>`;
+  return `<div class="toc">${list.map((a) => `<a href="${BASE}${a.id}/"><span class="t">${esc(a.title)}</span><time datetime="${isoDate(a.published_at)}">${fmtDot(a.published_at)}</time></a>`).join('')}</div>`;
 }
 
 function listRows(list, categories) {
