@@ -335,8 +335,13 @@
     .flow{grid-template-columns:repeat(4,1fr);gap:20px}
     .flow li{grid-template-columns:1fr;padding-bottom:0}
     .flow li::before{left:44px;right:-20px;top:21px;bottom:auto;width:auto;height:2px}
-    .feat{grid-template-columns:1fr 280px;gap:56px;padding-block:52px}
-    .feat.rev .feat-txt{order:2}
+    /* できること：パソコンでは札を3つ並べる（画面写真は上の部分だけ見せる） */
+    .feats{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin-top:36px}
+    .feat,.feat:first-of-type{display:flex;flex-direction:column;gap:18px;width:calc((100% - 40px) / 3);background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px 22px 26px}
+    .feat .phone{order:-1;align-self:center;width:200px;height:250px;overflow:hidden;padding:8px 8px 0;border-radius:30px 30px 0 0;box-shadow:none;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+    .feat .phone img{border-radius:23px 23px 0 0}
+    .feat h3{font-size:20px;margin:4px 0 10px}
+    .feat p{font-size:14.5px}
     .plans{grid-template-columns:1fr 1.2fr}
     .src{grid-template-columns:repeat(3,1fr)}
     .two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
@@ -492,6 +497,7 @@
     <p class="eyebrow">できること</p>
     <h2>解いて、確かめて、覚える。</h2>
 
+    <div class="feats">
     <div class="feat">
       <div class="feat-txt">
         <span class="tag">レベル判定</span>
@@ -532,6 +538,7 @@
         <p>法改正や働き方の話題、勉強のコツを、ニュースタブで読めます。</p>
       </div>
       <div class="phone"><img src="img/08_news.jpg" alt="ニュースタブ。新着の見出しと、画像つきの記事" loading="lazy" width="600" height="1280"></div>
+    </div>
     </div>
   </div>
 </section>
