@@ -341,6 +341,20 @@ main>*,.cover>*,.grid>*,.side>*,.series-grid>*{min-width:0}
 .ad .stores img{height:34px;width:auto}
 .ad .shot{align-self:end;justify-self:center;width:150px;border-radius:16px 16px 0 0;box-shadow:0 -4px 18px rgba(47,42,43,.14)}
 .ad.compact{margin-top:40px}
+.ad.mini{margin-top:22px;grid-template-columns:1fr 96px;gap:0 14px;padding:20px 0 0 20px}
+.ad.mini h3{font-size:18px;margin-top:12px}
+.ad.mini p{font-size:13px}
+.ad.mini .cta{margin:14px 0 20px}
+.ad.mini .shot{width:96px;border-radius:12px 12px 0 0}
+.side .ad.mini .nm img{width:44px;height:44px;border-radius:11px}
+.mix{display:grid;gap:30px 22px;grid-template-columns:1fr}
+.heads{display:grid;align-content:start;border-top:1px solid var(--line)}
+.heads a{display:grid;gap:2px;padding:13px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.heads time{font-family:var(--label);font-size:12px;color:var(--sub);letter-spacing:.06em}
+.heads .t{font-family:var(--serif);font-weight:700;font-size:15.5px;line-height:1.6}
+.heads a:hover .t{color:var(--rose)}
+@media (min-width:640px){.mix{grid-template-columns:1fr 1fr}.mix .heads{grid-column:1/-1}}
+@media (min-width:1000px){.mix{grid-template-columns:1fr 1fr 1fr;gap:34px 30px}.mix .heads{grid-column:auto}.heads a{padding:11px 0}.heads a:first-child{padding-top:0}.heads{border-top:0}}
 
 /* 2026-10-30 PC 向け：幅を広げ、右の「新しい記事」を大きく、法改正は見出しを左に置いて余白を詰める */
 @media (min-width:1000px){
@@ -542,20 +556,37 @@ function banner(compact, medium, content) {
 </a>`;
 }
 
+// 2026-12-30 代表：「新しい記事」の下にも札を置く（パソコンは右の列の空き・スマホも同じ位置）
+function sideAd(medium) {
+  return `<a class="ad mini" href="${esc(appPageUrl(medium))}" aria-label="社労士勉強くん アプリの紹介">
+<div class="text"><span class="tag">当社のアプリ</span>
+<div class="nm"><img src="/sharoushi/img/icon.png" alt="" width="52" height="52"><div>社労士勉強くん<small>無料で1日6問・登録不要</small></div></div>
+<h3>解くたびに、<mark>スコアが伸びる。</mark></h3><p>社労士試験の一問一答アプリ。あなたに合った難しさの問題が出ます。</p>
+<div class="cta"><span class="go">無料で試してみる</span></div></div>
+<img class="shot" src="/sharoushi/img/05_result.jpg" alt="" width="338" height="720" loading="lazy">
+</a>`;
+}
+// 2026-12-30 代表：記事の多さが伝わるように、写真つき2本＋文字だけの見出し
+function mixRows(list, categories) {
+  const big = list.slice(0, 2), rest = list.slice(2);
+  return `<div class="mix">${big.map((a) => card(a, categories)).join('\n')}
+${rest.length ? `<div class="heads">${rest.map((a) => `<a href="${BASE}${a.id}/"><time datetime="${isoDate(a.published_at)}">${fmtDot(a.published_at)}</time><span class="t">${esc(a.title)}</span></a>`).join('')}</div>` : ''}</div>`;
+}
+
 // ── トップ ──────────────────────────────────
 function topPage(articles, categories) {
   const hero = articles.slice(0, 4);
   const law = articles.filter((a) => a.category === '法改正').slice(0, 5);
   const withSeries = articles.filter((a) => a.series).slice(0, 3);
-  const hr = articles.filter((a) => a.category === '人事制度' || a.category === '採用').slice(0, 3);
-  const study = articles.filter((a) => a.category === '学習').slice(0, 3);
+  const hr = articles.filter((a) => a.category === '人事制度' || a.category === '採用').slice(0, 7);
+  const study = articles.filter((a) => a.category === '学習').slice(0, 7);
   const sections = [];
   const head = (kicker, title, desc) => `<div class="band-head"><span class="kicker">${kicker}</span><h2>${title}</h2><span class="desc">${desc}</span><span class="orn"></span></div>`;
 
   if (hero.length) {
     sections.push(`<section class="cover" aria-label="新着">
 ${card(hero[0], categories, { heading: 'h2', cls: 'card lead', excerpt: true })}
-${hero.length > 1 ? `<div class="side"><p class="side-ttl">新しい記事</p>${hero.slice(1).map((a) => card(a, categories)).join('\n')}</div>` : ''}
+${hero.length > 1 ? `<div class="side"><p class="side-ttl">新しい記事</p>${hero.slice(1).map((a) => card(a, categories)).join('\n')}${sideAd('top-side')}</div>` : ''}
 </section>`);
   }
   if (law.length) {
@@ -578,13 +609,13 @@ ${head('毎月、同じ形で', '統計の連載', '毎月の統計を同じ形�
   if (hr.length) {
     sections.push(`<section class="band sage">
 ${head('現場で役立つ', '人事のしごと', '採用・制度・人的資本など、人事の仕事にかかわる話題です')}
-<div class="grid">${hr.map((a) => card(a, categories)).join('\n')}</div>
+${mixRows(hr, categories)}
 <a class="more" href="${BASE}category/${hr[0].category === '採用' ? 'hiring' : 'hr'}/">人事制度・採用の記事 →</a>
 </section>`);
   }
   sections.push(`<section class="band">
 ${study.length ? `${head('働きながら、続ける', '勉強のこと', '続け方や1年の組み立てなど、社労士試験の効果的な勉強法についてです')}
-<div class="grid">${study.map((a) => card(a, categories)).join('\n')}</div>
+${mixRows(study, categories)}
 <a class="more" href="${BASE}category/study/">学習の記事 →</a>` : ''}
 ${banner(false, 'top')}
 </section>`);
