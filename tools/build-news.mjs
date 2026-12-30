@@ -528,16 +528,16 @@ function listRows(list, categories) {
 // アプリのバナー（2026-10-11 代表：自然な広告っぽく。「当社のアプリ」と明記して広告であることを隠さない）
 // 2026-10-30 デザイン案 A3：紙面は明朝、この案内だけゴシックにして宣伝だと分かるように。文言・画像・リンク先は前のまま
 function banner(compact, medium, content) {
-  const shot = compact ? '/sharoushi/img/02_level.jpg' : '/sharoushi/img/01_home.jpg';
-  const h3 = compact ? 'すきま時間に、<mark>10問ずつ。</mark>' : 'いまの実力、<mark>科目ごとに数字で。</mark>';
+  const shot = compact ? '/sharoushi/img/05_result.jpg' : '/sharoushi/img/01_home.jpg';
+  const h3 = compact ? 'すきま時間に、<mark>3問ずつ。</mark>' : '解くたびに、<mark>スコアが伸びる。</mark>';
   const p = compact
-    ? '7科目・約6,900問。最初のレベル判定で、科目ごとの現在地が分かります。'
-    : '最初のレベル判定で現在地が分かり、10問解くたびにスコアとランクが動きます。7科目・約6,900問。登録・ログインは要りません。';
+    ? '社労士試験の一問一答アプリ。いきなり難しい問題は出ません。最初のレベル判定で、あなたに合った難しさから始まります。'
+    : 'いまの実力が科目ごとに分かる、社労士試験の一問一答アプリです。最初のレベル判定で、あなたに合った難しさの問題が出ます。9科目・約8,600問。';
   return `<a class="ad${compact ? ' compact' : ''}" href="${esc(appPageUrl(medium, content))}" aria-label="社労士勉強くん アプリの紹介">
 <div class="text"><span class="tag">当社のアプリ</span>
 <div class="nm"><img src="/sharoushi/img/icon.png" alt="" width="52" height="52"><div>社労士勉強くん<small>iPhone・Android　無料で1日6問・登録不要</small></div></div>
 <h3>${h3}</h3><p>${p}</p>
-<div class="cta"><span class="go">アプリを見る</span><span class="stores"><img src="/assets/badges/app-store-ja.svg" alt="App Store" width="102" height="34"><img src="/assets/badges/google-play-ja.png" alt="Google Play" width="115" height="34"></span></div></div>
+<div class="cta"><span class="go">無料で試してみる</span><span class="stores"><img src="/assets/badges/app-store-ja.svg" alt="App Store" width="102" height="34"><img src="/assets/badges/google-play-ja.png" alt="Google Play" width="115" height="34"></span></div></div>
 <img class="shot" src="${shot}" alt="" width="338" height="720" loading="lazy">
 </a>`;
 }
