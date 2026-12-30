@@ -272,6 +272,15 @@
   .try-lbl small{font-weight:700;font-size:13px;color:var(--sub);margin-left:6px}
   .cta .try-lbl small{color:var(--on-navy-sub)}
   .mid{margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
+  .nb{display:inline-block}
+  #rank h2{text-wrap:wrap}
+  .doors{display:grid;gap:22px;margin-top:30px}
+  .door{background:var(--wash);border-radius:18px;padding:20px 16px}
+  .door>h3{font-size:16px;color:var(--navy);margin-bottom:14px}
+  .door .qa{gap:12px}
+  .rank-cap{font-family:var(--display);font-weight:700;font-size:13px;color:var(--sub);margin:28px 0 0}
+  .rank-cap+.rank-table{margin-top:8px}
+  .rk{padding:7px 14px}
   /* スマホの下に固定するボタン */
   .dock{display:none}
   @media (max-width:759px){
@@ -288,6 +297,10 @@
     .hero{padding-block:64px 90px}
     .hero .wrap{grid-template-columns:1.15fr .85fr;align-items:center;gap:48px}
     .concept{grid-template-columns:repeat(3,1fr)}
+    .doors{grid-template-columns:1fr 1fr}
+    #rank h2{font-size:29px}
+    .door{padding:26px 24px}
+    .rank-cap{margin-top:0}
     .flow{grid-template-columns:repeat(4,1fr);gap:20px}
     .flow li{grid-template-columns:1fr;padding-bottom:0}
     .flow li::before{left:44px;right:-20px;top:21px;bottom:auto;width:auto;height:2px}
@@ -321,61 +334,14 @@
         <img src="img/icon.png" alt="社労士勉強くん アイコン" width="56" height="56">
         <div><b>社労士勉強くん</b><span>社労士試験の一問一答アプリ</span></div>
       </div>
-      <h1>社労士の勉強、<br>まず<mark>3問から。</mark></h1>
-      <p class="lead">社労士（社会保険労務士）試験の一問一答アプリです。登録なし、無料で1日6問。最初に9問ほど答えると、いまの実力が科目ごとに分かり、あなたに合った難しさの問題から始まります。</p>
+      <h1>解くたびに、<br><mark>スコアが伸びる。</mark></h1>
+      <p class="lead">いまの実力が科目ごとに分かる、社労士（社会保険労務士）試験の一問一答アプリです。あなたに合った難しさの問題が出ます。</p>
       <ul class="facts">
-        <li><span class="num">9</span>科目</li>
-        <li>約<span class="num">8,600</span>問</li>
-        <li>登録・ログイン不要</li>
-        <li><span class="num">3</span>問ずつ、何セットでも</li>
         <li>無料で1日<span class="num">6</span>問</li>
+        <li>登録・ログイン不要</li>
+        <li><span class="num">9</span>科目・約<span class="num">8,600</span>問</li>
       </ul>
-
-      <div class="say hero-say">
-        <img src="img/guide_smile.svg" alt="" width="64" height="64">
-        <p>勉強を始めたばかりでも大丈夫です。分からない問題は「分からない」を選べます。</p>
-      </div>
-
-      <div class="stores">
-        <p class="try-lbl">無料ではじめる<small>登録なし・1日6問まで無料</small></p>
-        <div class="row">
-          <a class="badge live" href="https://apps.apple.com/jp/app/id6812129020" target="_blank" rel="noopener"><img src="../assets/badges/app-store-ja.svg" alt="App Store からダウンロード" width="120" height="44"></a>
-          <a class="badge live" href="https://play.google.com/store/apps/details?id=com.tadimaru.rom" target="_blank" rel="noopener"><img src="../assets/badges/google-play-ja.png" alt="Google Play で手に入れよう" width="148" height="44"></a>
-        </div>
-        <p class="note"><b>iPhone 版・Android 版 配信中</b></p>
-      </div>
-    </div>
-    <div class="phone"><img src="img/01_home.jpg" alt="ホーム画面：おすすめの3問と、科目ごとのスコアとランク" width="600" height="1280"></div>
-  </div>
-</header>
-
-<section class="wash" id="concept">
-  <div class="wrap">
-    <p class="eyebrow">はじめての方へ</p>
-    <h2>こんな不安、ありませんか。</h2>
-    <div class="talk">
-      <div class="qa">
-        <div class="say"><img src="img/learner_worry.svg" alt="受験生" width="64" height="64" loading="lazy"><p>スコアとかランクとか、難しそう…。私でも使えるのかな。</p></div>
-        <div class="say guide"><img src="img/guide_point.svg" alt="案内役" width="64" height="64" loading="lazy"><p><b>最初は9問ほど、答えるだけです。</b>分からない問題は「分からない」で大丈夫。いまの位置が分かるので、易しすぎず難しすぎない問題から始められます。</p></div>
-      </div>
-      <div class="qa">
-        <div class="say"><img src="img/learner_worry.svg" alt="受験生" width="64" height="64" loading="lazy"><p>勉強を始めたばかりで、何から手をつければいいのか…。</p></div>
-        <div class="say guide"><img src="img/guide_point.svg" alt="案内役" width="64" height="64" loading="lazy"><p><b>今日やる3問を、アプリがおすすめします。</b>よく出る基本から順に出るので、自分で選ばなくて大丈夫です。答えるとすぐに解説が出ます。</p></div>
-      </div>
-      <div class="qa">
-        <div class="say"><img src="img/learner_worry.svg" alt="受験生" width="64" height="64" loading="lazy"><p>忙しくて、まとまった時間がとれません。</p></div>
-        <div class="say guide"><img src="img/guide_point.svg" alt="案内役" width="64" height="64" loading="lazy"><p><b>1回3問で、ひと区切りです。</b>通勤中やお昼休みのすきま時間に。時間がある日は、続けて次の3問も解けます。</p></div>
-      </div>
-      <div class="qa">
-        <div class="say"><img src="img/learner_worry.svg" alt="受験生" width="64" height="64" loading="lazy"><p>続くか分からないのに、お金をかけるのはちょっと…。</p></div>
-        <div class="say guide"><img src="img/guide_point.svg" alt="案内役" width="64" height="64" loading="lazy"><p><b>無料のまま、毎日6問解けます。</b>登録もいりません。レベル判定も解説も記録も無料です。もっと解きたくなったら、その時に考えてください。</p></div>
-      </div>
-    </div>
-    <div class="glad">
-      <img src="img/learner_glad.svg" alt="" width="76" height="76" loading="lazy">
-      <p>どこができていて、どこがまだか。<br>数字で見えるから、分かりやすい。</p>
-    </div>
-    <div class="stores mid">
+  <div class="stores">
       <p class="try-lbl">無料ではじめる<small>登録なし・1日6問まで無料</small></p>
       <div class="row">
         <a class="badge live" href="https://apps.apple.com/jp/app/id6812129020" target="_blank" rel="noopener"><img src="../assets/badges/app-store-ja.svg" alt="App Store からダウンロード" width="120" height="44"></a>
@@ -383,89 +349,17 @@
       </div>
       <p class="note"><b>iPhone 版・Android 版 配信中</b></p>
     </div>
+    </div>
+    <div class="phone"><img src="img/05_result.jpg" alt="3問を解いた結果の画面：スコアのバーが伸びている" width="600" height="1280"></div>
   </div>
-</section>
+</header>
 
-<section id="flow">
-  <div class="wrap">
-    <p class="eyebrow">使いかた</p>
-    <h2>はじめての日の流れ</h2>
-    <ol class="flow">
-      <li><span class="n">1</span><div><h3>目指す試験を選ぶ</h3><p>2027年・2028年・2029年の試験から選びます。登録やログインはありません。</p></div></li>
-      <li><span class="n">2</span><div><h3>レベル判定</h3><p>科目ごとに四択を9問前後。分からない問題は「分からない」を選べます。</p></div></li>
-      <li><span class="n">3</span><div><h3>おすすめの3問</h3><p>ランクの低い科目から、あなたに合った難しさで出題します。1セットは1科目。続けて次のセットも解けます。</p></div></li>
-      <li><span class="n">4</span><div><h3>区切りで振り返る</h3><p>3問ごとに正解数とスコアの動き。解いた問題の解説をもう一度見られます。</p></div></li>
-    </ol>
-  </div>
-</section>
-
-<section class="wash" id="features">
-  <div class="wrap">
-    <p class="eyebrow">できること</p>
-    <h2>解いて、確かめて、覚える。</h2>
-
-    <div class="feat">
-      <div class="feat-txt">
-        <span class="tag">レベル判定</span>
-        <h3>最初の9問で、<br>出発点が決まる。</h3>
-        <p>四択を3問ずつ解き、正答率に合わせて難しさを上げ下げしながら、その科目のいまのランクを判定します。</p>
-      </div>
-      <div class="phone"><img src="img/07_placement.jpg" alt="レベル判定の四択問題" loading="lazy" width="600" height="1280"></div>
-    </div>
-
-    <div class="feat rev">
-      <div class="feat-txt">
-        <span class="tag">3つの形式</span>
-        <h3>ひとつの知識を、<br>3つの角度から。</h3>
-        <p>同じ形式ばかりでは、答え方に慣れただけで終わりがちです。○×で正誤を判断し、四択で紛らわしい選択肢と見分け、穴埋めで数字や用語を正確に思い出す。形を変えて問うことで、知識が本番で使える形で定着します。問題の順番と選択肢の並びも毎回変わります。</p>
-        <div class="kinds"><span><i>○×</i>一問一答</span><span><i>4</i>四択</span><span><i>___</i>穴埋め</span></div>
-      </div>
-      <div class="phone"><img src="img/03_choice.jpg" alt="四択の問題を解いている画面" loading="lazy" width="600" height="1280"></div>
-    </div>
-
-    <div class="feat">
-      <div class="feat-txt">
-        <span class="tag">解説と出典</span>
-        <h3>答えたら、すぐ条文へ。</h3>
-        <p>答えるとすぐに解説が出て、問題の元になった条文・判例の知識をその場で確かめられます。「なぜそうなるのか」まで戻れるので、丸暗記で終わりません。気になった問題には印とメモを残せて、記録タブから一覧で見直せます。</p>
-      </div>
-      <div class="phone"><img src="img/04_explanation.jpg" alt="解説と、元になった条文の本文" loading="lazy" width="600" height="1280"></div>
-    </div>
-
-    <div class="feat rev">
-      <div class="feat-txt">
-        <span class="tag">3問ごとの区切り</span>
-        <h3>スコアが伸びる瞬間を、<br>見届ける。</h3>
-        <p>3問を解き終えるたびに、正解数と、スコアのバーがどれだけ伸びたかが出ます。間違えた問題は一覧から開いて、解説を読み直せます。</p>
-      </div>
-      <div class="phone"><img src="img/05_result.jpg" alt="3問の結果。スコアのバーと、このセットの問題の一覧" loading="lazy" width="600" height="1280"></div>
-    </div>
-
-    <div class="feat">
-      <div class="feat-txt">
-        <span class="tag">記録</span>
-        <h3>続けた時間が、<br>グラフになる。</h3>
-        <p>直近2週間の学習時間と解いた問題数、科目ごとのスコアの推移を、週・月・四半期・半年・年で振り返れます。</p>
-      </div>
-      <div class="phone"><img src="img/06_record.jpg" alt="記録タブ。学習時間のグラフと科目ごとのスコアの推移" loading="lazy" width="600" height="1280"></div>
-    </div>
-    <div class="feat rev" id="news">
-      <div class="feat-txt">
-        <span class="tag">ニュース</span>
-        <h3>試験の外でも、<br>知識がつながる。</h3>
-        <p>法改正や労働の統計、人事の話題、学習のコツを、ニュースタブで読めます。条文で覚えたことが、いまの職場でどう動いているかが見えてきます。読んだ記事は端末の中だけで覚え、まだ読んでいない記事を先に並べます。</p>
-      </div>
-      <div class="phone"><img src="img/08_news.jpg" alt="ニュースタブ。新着の見出しと、画像つきの記事" loading="lazy" width="600" height="1280"></div>
-    </div>
-  </div>
-</section>
-
-<section id="rank">
+<section class="wash" id="rank">
   <div class="wrap two">
     <div>
       <p class="eyebrow">スコアとランク</p>
-      <h2>いつも、いまの自分に<br>ちょうどいい問題を。</h2>
-      <p class="lead">問題には、過去の本試験での出題頻度などをもとに F〜A の6段階のランクを付けています。あなたのスコアもこのランクと連動していて、正解が続けばスコアが上がり、上のランクの問題が出るようになります。</p>
+      <h2><span class="nb">毎日やると、</span><span class="nb">スコアが伸びる。</span><br><span class="nb">ランクが上がると、</span><span class="nb">うれしい。</span></h2>
+      <p class="lead">3問解くたびに、スコアのバーがどれだけ伸びたかが出ます。ランクは F から A までの6段階。正解が続くと、上のランクへ上がります。</p>
       <div class="ladder" aria-label="3問解いたあとのスコアの動きの例">
         <div class="ladder-hd">
           <b>労基・安衛　3 / 3 問正解</b>
@@ -479,18 +373,123 @@
         <div class="band-lbl"><span>F</span><span class="on">E</span><span>D</span><span>C</span><span>B</span><span>A</span></div>
       </div>
       <ul class="merits">
-        <li><b>伸びしろだけを解ける</b>もう分かっている易しい問題で時間を使わず、歯が立たない難問で手が止まることもありません。限られた時間を、いま伸ばせるところに使えます。</li>
-        <li><b>よく出るところから固まる</b>頻出の基本から始まり、力がつくにつれて差がつく論点へ。全範囲をやみくもに回すより、得点につながりやすい順に積み上がります。</li>
+        <li><b>いつも、ちょうどいい難しさ</b>いまのスコアに合った問題が出ます。難しすぎて手が止まることも、簡単すぎて飽きることもありません。</li>
+        <li><b>よく出るところから覚えられる</b>過去の本試験でよく出た基本から始まり、力がつくにつれて、差がつく論点へ進みます。</li>
       </ul>
     </div>
-    <div class="rank-table">
-      <div class="rk"><span class="l">A</span><p>細かい数字や例外まで</p><span class="r">8,000〜</span></div>
-      <div class="rk"><span class="l">B</span><p>本試験で差がつく論点</p><span class="r">6,400〜</span></div>
-      <div class="rk"><span class="l">C</span><p>よく出る論点を一通り</p><span class="r">4,800〜</span></div>
-      <div class="rk"><span class="l">D</span><p>頻出の基本を固める</p><span class="r">3,200〜</span></div>
-      <div class="rk"><span class="l">E</span><p>条文の骨組みをつかむ</p><span class="r">1,600〜</span></div>
-      <div class="rk"><span class="l">F</span><p>まずはここから</p><span class="r">0〜</span></div>
+    <div>
+      <p class="rank-cap">ランクの目安</p>
+      <div class="rank-table">
+        <div class="rk"><span class="l">A</span><p>細かい数字や例外まで</p><span class="r">8,000〜</span></div>
+        <div class="rk"><span class="l">B</span><p>本試験で差がつく論点</p><span class="r">6,400〜</span></div>
+        <div class="rk"><span class="l">C</span><p>よく出る論点を一通り</p><span class="r">4,800〜</span></div>
+        <div class="rk"><span class="l">D</span><p>頻出の基本を固める</p><span class="r">3,200〜</span></div>
+        <div class="rk"><span class="l">E</span><p>条文の骨組みをつかむ</p><span class="r">1,600〜</span></div>
+        <div class="rk"><span class="l">F</span><p>まずはここから</p><span class="r">0〜</span></div>
+      </div>
     </div>
+  </div>
+</section>
+
+<section id="concept">
+  <div class="wrap">
+    <p class="eyebrow">こんな方に</p>
+    <h2>こんな悩み、ありませんか。</h2>
+    <div class="doors">
+      <div class="door">
+        <h3>勉強を進めている方</h3>
+        <div class="qa">
+          <div class="say"><img src="img/learner_worry.svg" alt="受験生" width="64" height="64" loading="lazy"><p>テキストは進めているけど、どこまで身についているのか分からなくて…。</p></div>
+          <div class="say guide"><img src="img/guide_point.svg" alt="案内役" width="64" height="64" loading="lazy"><p><b>それなら、ぴったりです。</b>科目ごとのいまの実力を、スコアとランクで見られます。</p></div>
+          <div class="say"><img src="img/learner_worry.svg" alt="受験生" width="64" height="64" loading="lazy"><p>スコアとかランクとか、難しそう…。まだそのレベルじゃない気もします。</p></div>
+          <div class="say guide"><img src="img/guide_smile.svg" alt="案内役" width="64" height="64" loading="lazy"><p><b>最初は9問ほど、答えるだけです。</b>いまの位置から始まるので、最初は低くて当たり前。解くたびに上がっていきます。</p></div>
+        </div>
+      </div>
+      <div class="door">
+        <h3>これから始める方</h3>
+        <div class="qa">
+          <div class="say"><img src="img/learner2_worry.svg" alt="受験生" width="64" height="64" loading="lazy"><p>社労士に興味はあるけど、何から始めればいいのか…。</p></div>
+          <div class="say guide"><img src="img/guide_point.svg" alt="案内役" width="64" height="64" loading="lazy"><p><b>まず、問題を解いてみるのがおすすめです。</b>どんなことを学ぶ試験なのかが、いちばん早く分かります。</p></div>
+          <div class="say"><img src="img/learner2_worry.svg" alt="受験生" width="64" height="64" loading="lazy"><p>いきなり問題ですか？ まだ何も知らないのに。</p></div>
+          <div class="say guide"><img src="img/guide_smile.svg" alt="案内役" width="64" height="64" loading="lazy"><p><b>よく出る基本から出ます。</b>答えるたびに解説が出るので、読みながら覚えられます。無料・登録なしなので、合うかどうかを試せます。</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="concept">
+      <div><h3>忙しくて、時間がとれない</h3><p>1回3問で、ひと区切りです。通勤中やお昼休みのすきま時間に進められます。</p></div>
+      <div><h3>続くか分からないのに、お金は…</h3><p>無料のまま、毎日6問解けます。レベル判定も解説も記録も無料です。</p></div>
+      <div><h3>登録がめんどう</h3><p>登録もログインもありません。入れたら、すぐに始められます。</p></div>
+    </div>
+    <div class="stores mid">
+      <p class="try-lbl">無料ではじめる<small>登録なし・1日6問まで無料</small></p>
+      <div class="row">
+        <a class="badge live" href="https://apps.apple.com/jp/app/id6812129020" target="_blank" rel="noopener"><img src="../assets/badges/app-store-ja.svg" alt="App Store からダウンロード" width="120" height="44"></a>
+        <a class="badge live" href="https://play.google.com/store/apps/details?id=com.tadimaru.rom" target="_blank" rel="noopener"><img src="../assets/badges/google-play-ja.png" alt="Google Play で手に入れよう" width="148" height="44"></a>
+      </div>
+      <p class="note"><b>iPhone 版・Android 版 配信中</b></p>
+    </div>
+  </div>
+</section>
+
+<section class="wash" id="features">
+  <div class="wrap">
+    <p class="eyebrow">できること</p>
+    <h2>解いて、確かめて、覚える。</h2>
+
+    <div class="feat">
+      <div class="feat-txt">
+        <span class="tag">レベル判定</span>
+        <h3>いきなり難しい問題は、<br>出ません。</h3>
+        <p>最初に9問ほど答えると、いまのあなたに合った難しさが分かります。分からない問題は「分からない」を選べます。</p>
+      </div>
+      <div class="phone"><img src="img/07_placement.jpg" alt="レベル判定の四択問題" loading="lazy" width="600" height="1280"></div>
+    </div>
+    <div class="feat rev">
+      <div class="feat-txt">
+        <span class="tag">3つの形式</span>
+        <h3>形を変えて聞かれるから、<br>しっかり覚えられる。</h3>
+        <p>○×・四択・穴埋めの3つの形で出題します。同じ知識を形を変えて聞かれるので、答え方の慣れで終わりません。</p>
+        <div class="kinds"><span><i>○×</i>一問一答</span><span><i>4</i>四択</span><span><i>___</i>穴埋め</span></div>
+      </div>
+      <div class="phone"><img src="img/03_choice.jpg" alt="四択の問題を解いている画面" loading="lazy" width="600" height="1280"></div>
+    </div>
+    <div class="feat">
+      <div class="feat-txt">
+        <span class="tag">解説と出典</span>
+        <h3>間違えても、<br>その場で理由が分かる。</h3>
+        <p>答えるとすぐに解説が出て、元になった条文や判例も確かめられます。気になった問題には印とメモを残せます。</p>
+      </div>
+      <div class="phone"><img src="img/04_explanation.jpg" alt="解説と、元になった条文の本文" loading="lazy" width="600" height="1280"></div>
+    </div>
+    <div class="feat rev">
+      <div class="feat-txt">
+        <span class="tag">記録</span>
+        <h3>がんばった分が、<br>グラフで残る。</h3>
+        <p>学習時間と解いた問題数、科目ごとのスコアの伸びを、グラフで振り返れます。</p>
+      </div>
+      <div class="phone"><img src="img/06_record.jpg" alt="記録タブ。学習時間のグラフと科目ごとのスコアの推移" loading="lazy" width="600" height="1280"></div>
+    </div>
+    <div class="feat" id="news">
+      <div class="feat-txt">
+        <span class="tag">ニュース</span>
+        <h3>息抜きに読める<br>ニュースも届く。</h3>
+        <p>法改正や働き方の話題、勉強のコツを、ニュースタブで読めます。</p>
+      </div>
+      <div class="phone"><img src="img/08_news.jpg" alt="ニュースタブ。新着の見出しと、画像つきの記事" loading="lazy" width="600" height="1280"></div>
+    </div>
+  </div>
+</section>
+
+<section id="flow">
+  <div class="wrap">
+    <p class="eyebrow">使いかた</p>
+    <h2>はじめての日の流れ</h2>
+    <ol class="flow">
+      <li><span class="n">1</span><div><h3>目指す試験を選ぶ</h3><p>2027年・2028年・2029年の試験から選びます。登録やログインはありません。</p></div></li>
+      <li><span class="n">2</span><div><h3>レベル判定</h3><p>科目ごとに四択を9問前後。分からない問題は「分からない」を選べます。</p></div></li>
+      <li><span class="n">3</span><div><h3>おすすめの3問</h3><p>あなたに合った難しさで出題します。続けて次の3問も解けます。</p></div></li>
+      <li><span class="n">4</span><div><h3>スコアが伸びる</h3><p>3問ごとに、正解数とスコアの伸びが出ます。解説をもう一度見られます。</p></div></li>
+    </ol>
   </div>
 </section>
 
@@ -594,7 +593,7 @@
 
 <section class="cta" id="get">
   <div class="wrap">
-    <h2>まずは無料で、<br>3問から。</h2>
+    <h2>まずは無料で、<br>いまの実力をチェック。</h2>
     <p>登録なし。インストールしたら、すぐにレベル判定が始まります。最初の1科目は9問ほどで終わります。</p>
     <div class="stores">
       <p class="try-lbl">無料ではじめる<small>登録なし・1日6問まで無料</small></p>
