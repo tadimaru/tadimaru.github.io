@@ -9,10 +9,11 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="社労士試験の実力を、科目ごとに数字で。最初のレベル判定で現在地が分かり、解くたびにスコアとランクが動きます。一般常識を含む9科目・約8,600問、1回3問ずつ何セットでも。登録不要で、無料で1日6問まで。">
+<meta name="description" content="社労士（社会保険労務士）試験の一問一答アプリ。登録なし・無料で1日6問。最初に9問ほど答えると、いまの実力が科目ごとに分かり、合った難しさの問題から始められます。9科目・約8,600問、1回3問ずつ。iPhone・Android 対応。">
+<meta name="color-scheme" content="light">
 <meta property="og:type" content="website">
-<meta property="og:title" content="社労士勉強くん — いまの実力、科目ごとに数字で">
-<meta property="og:description" content="レベル判定で現在地が分かり、解くたびにスコアとランクが動く。一般常識を含む9科目・約8,600問、1回3問ずつ何セットでも。">
+<meta property="og:title" content="社労士勉強くん｜社労士試験の一問一答アプリ">
+<meta property="og:description" content="登録なし・無料で1日6問。最初の9問ほどで、いまの実力が科目ごとに分かります。9科目・約8,600問、1回3問ずつ。">
 <meta property="og:url" content="https://tadimaru.com/sharoushi/">
 <meta property="og:image" content="https://tadimaru.com/sharoushi/img/ogp.jpg">
 <meta property="og:site_name" content="合同会社たでぃまる">
@@ -24,9 +25,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Barlow:wght@600;700&display=swap">
-<title>社労士勉強くん</title>
+<title>社労士勉強くん｜社労士試験の一問一答アプリ（レベル判定つき・無料で1日6問）</title>
 <style>
   :root{
+    color-scheme:light;
     --navy:#1f4b8e;
     --navy-deep:#163a70;
     --ink:#17213a;
@@ -44,20 +46,6 @@
     --display:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;
     --body:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic",Meiryo,sans-serif;
     --num:"Barlow","Segoe UI",system-ui,sans-serif;
-  }
-  @media (prefers-color-scheme:dark){
-    :root:not([data-theme="light"]){
-      --navy:#8fb0ea; --navy-deep:#1c3563; --ink:#e7ecf5; --sub:#a4b0c6;
-      --paper:#111a2b; --wash:#0b1322; --line:#26344d; --chip:#233a63;
-      --marker:rgba(255,215,80,.38); --ok:#4cc584;
-      --on-navy:#ffffff; --on-navy-sub:#b7c6e2; --phone:#000000; --shadow:0 18px 40px -18px rgba(0,0,0,.7);
-    }
-  }
-  :root[data-theme="dark"]{
-    --navy:#8fb0ea; --navy-deep:#1c3563; --ink:#e7ecf5; --sub:#a4b0c6;
-    --paper:#111a2b; --wash:#0b1322; --line:#26344d; --chip:#233a63;
-    --marker:rgba(255,215,80,.38); --ok:#4cc584;
-    --on-navy:#ffffff; --on-navy-sub:#b7c6e2; --phone:#000000; --shadow:0 18px 40px -18px rgba(0,0,0,.7);
   }
 
   *{box-sizing:border-box}
@@ -112,7 +100,7 @@
   .news-flag i{font-style:normal;font-family:var(--num);font-size:11.5px;letter-spacing:.08em;color:var(--on-navy);background:var(--navy-deep);border-radius:999px;padding:3px 9px}
   .news-flag:hover{text-decoration:underline}
   .app-id b{font-family:var(--display);font-size:18px;font-weight:900;line-height:1.3}
-  .hero h1{font-size:clamp(38px,11vw,62px);font-weight:900;letter-spacing:.02em;line-height:1.3}
+  .hero h1{font-size:clamp(36px,10vw,58px);font-weight:900;letter-spacing:.02em;line-height:1.3}
   .facts{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
   .facts li{
     border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;
@@ -266,6 +254,33 @@
   footer a{color:var(--sub)}
   footer p{margin:0;line-height:1.7}
 
+  /* 会話（不安に答える） */
+  .talk{display:grid;gap:26px;margin-top:30px;max-width:720px}
+  .qa{display:grid;gap:10px}
+  .say{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:start}
+  .say img{width:64px;height:64px;border-radius:50%}
+  .say p{margin:6px 0 0;background:var(--paper);border:1px solid var(--line);border-radius:4px 16px 16px 16px;padding:12px 16px;font-size:15px;line-height:1.75;justify-self:start}
+  .say.guide{grid-template-columns:1fr 64px}
+  .say.guide img{order:2}
+  .say.guide p{background:var(--chip);border-color:transparent;border-radius:16px 4px 16px 16px;justify-self:end}
+  .say.guide b{display:block;font-family:var(--display);font-size:16px}
+  .glad{display:flex;align-items:center;gap:14px;margin-top:30px}
+  .glad img{width:76px;height:76px;border-radius:50%;flex:none}
+  .glad p{margin:0;font-family:var(--display);font-weight:900;font-size:19px;line-height:1.5}
+  .hero-say{margin-top:22px;max-width:30em}
+  .try-lbl{font-family:var(--display);font-weight:900;font-size:17px;margin:0 0 10px}
+  .try-lbl small{font-weight:700;font-size:13px;color:var(--sub);margin-left:6px}
+  .cta .try-lbl small{color:var(--on-navy-sub)}
+  .mid{margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
+  /* スマホの下に固定するボタン */
+  .dock{display:none}
+  @media (max-width:759px){
+    .dock{display:block;position:fixed;left:0;right:0;bottom:0;z-index:11;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--paper) 94%,transparent);border-top:1px solid var(--line)}
+    .dock a{display:block;text-align:center;text-decoration:none;font-family:var(--display);font-weight:900;font-size:16px;color:var(--on-navy);background:var(--navy-deep);border-radius:999px;padding:12px}
+    .dock small{font-weight:700;font-size:12px;opacity:.85;margin-left:6px}
+    body{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
+  }
+
   /* 大きい画面 */
   @media (min-width:760px){
     section{padding-block:96px}
@@ -295,7 +310,7 @@
   <div class="wrap">
     <img src="img/icon.png" alt="" width="30" height="30">
     <b>社労士勉強くん</b>
-    <a class="go" href="#get">ダウンロード</a>
+    <a class="go" href="#get">無料ではじめる</a>
   </div>
 </div>
 
@@ -304,12 +319,10 @@
     <div>
       <div class="app-id">
         <img src="img/icon.png" alt="社労士勉強くん アイコン" width="56" height="56">
-        <div><b>社労士勉強くん</b><span>社会保険労務士 試験対策アプリ</span></div>
+        <div><b>社労士勉強くん</b><span>社労士試験の一問一答アプリ</span></div>
       </div>
-      <!-- 2026-11 v1.2 のお知らせ。公開から1か月ほどで外す -->
-      <a class="news-flag" href="#contents"><i>NEW</i>一般常識（労一・社一）が加わりました（v1.2）</a>
-      <h1>いまの実力、<br>科目ごとに<mark>数字で。</mark></h1>
-      <p class="lead">最初のレベル判定で、科目ごとの現在地が分かります。3問ずつ解くたびにスコアとランクが動き、どこが伸びてどこが弱いかが数字で見えます。いま通っている講座やお手持ちのテキストで学んだことを、このアプリで確かめられます。</p>
+      <h1>社労士の勉強、<br>まず<mark>3問から。</mark></h1>
+      <p class="lead">社労士（社会保険労務士）試験の一問一答アプリです。登録なし、無料で1日6問。最初に9問ほど答えると、いまの実力が科目ごとに分かり、あなたに合った難しさの問題から始まります。</p>
       <ul class="facts">
         <li><span class="num">9</span>科目</li>
         <li>約<span class="num">8,600</span>問</li>
@@ -318,20 +331,13 @@
         <li>無料で1日<span class="num">6</span>問</li>
       </ul>
 
-      <div class="ladder" aria-label="3問解いたあとのスコアの動きの例">
-        <div class="ladder-hd">
-          <b>労基・安衛　3 / 3 問正解</b>
-          <span class="score">スコア <span class="num">2,638</span><span class="plus">+152</span></span>
-        </div>
-        <div class="bands">
-          <span class="band"><i style="--w:100%"></i></span>
-          <span class="band now"><i style="--w:65%;--from:55%"></i></span>
-          <span class="band"></span><span class="band"></span><span class="band"></span><span class="band"></span>
-        </div>
-        <div class="band-lbl"><span>F</span><span class="on">E</span><span>D</span><span>C</span><span>B</span><span>A</span></div>
+      <div class="say hero-say">
+        <img src="img/guide_smile.svg" alt="" width="64" height="64">
+        <p>勉強を始めたばかりでも大丈夫です。分からない問題は「分からない」を選べます。</p>
       </div>
 
       <div class="stores">
+        <p class="try-lbl">無料ではじめる<small>登録なし・1日6問まで無料</small></p>
         <div class="row">
           <a class="badge live" href="https://apps.apple.com/jp/app/id6812129020" target="_blank" rel="noopener"><img src="../assets/badges/app-store-ja.svg" alt="App Store からダウンロード" width="120" height="44"></a>
           <a class="badge live" href="https://play.google.com/store/apps/details?id=com.tadimaru.rom" target="_blank" rel="noopener"><img src="../assets/badges/google-play-ja.png" alt="Google Play で手に入れよう" width="148" height="44"></a>
@@ -345,13 +351,37 @@
 
 <section class="wash" id="concept">
   <div class="wrap">
-    <p class="eyebrow">範囲が広すぎて、どこまでできているか分からない</p>
-    <h2>メインの教材はそのまま。<br>「確かめる」を、ここで。</h2>
-    <p class="lead">社労士試験は一般常識を含めて9科目・1年がかり。講座を進めるだけで手一杯になり、どの科目がどこまで定着しているのか、自分でも分からなくなります。このアプリは、その「いまどこにいるか」を数字にして、次に解くべき科目を示します。</p>
-    <div class="concept">
-      <div><h3>現在地が分かる</h3><p>最初のレベル判定で、科目ごとの実力を F〜A のランクとスコアにします。易しすぎず、難しすぎない問題から始まります。</p></div>
-      <div><h3>伸びが見える</h3><p>解くたびにスコアが動き、弱い科目がひと目で分かります。学習時間とスコアの推移は、グラフで振り返れます。</p></div>
-      <div><h3>3問ずつ、何セットでも</h3><p>1セットは3問で、ちょっとした待ち時間に終わります。時間がある日は続けて何セットでも。連続日数と学習のお知らせが、明日につなげます。</p></div>
+    <p class="eyebrow">はじめての方へ</p>
+    <h2>こんな不安、ありませんか。</h2>
+    <div class="talk">
+      <div class="qa">
+        <div class="say"><img src="img/learner_worry.svg" alt="受験生" width="64" height="64" loading="lazy"><p>スコアとかランクとか、難しそう…。私でも使えるのかな。</p></div>
+        <div class="say guide"><img src="img/guide_point.svg" alt="案内役" width="64" height="64" loading="lazy"><p><b>最初は9問ほど、答えるだけです。</b>分からない問題は「分からない」で大丈夫。いまの位置が分かるので、易しすぎず難しすぎない問題から始められます。</p></div>
+      </div>
+      <div class="qa">
+        <div class="say"><img src="img/learner_worry.svg" alt="受験生" width="64" height="64" loading="lazy"><p>勉強を始めたばかりで、何から手をつければいいのか…。</p></div>
+        <div class="say guide"><img src="img/guide_point.svg" alt="案内役" width="64" height="64" loading="lazy"><p><b>今日やる3問を、アプリがおすすめします。</b>よく出る基本から順に出るので、自分で選ばなくて大丈夫です。答えるとすぐに解説が出ます。</p></div>
+      </div>
+      <div class="qa">
+        <div class="say"><img src="img/learner_worry.svg" alt="受験生" width="64" height="64" loading="lazy"><p>忙しくて、まとまった時間がとれません。</p></div>
+        <div class="say guide"><img src="img/guide_point.svg" alt="案内役" width="64" height="64" loading="lazy"><p><b>1回3問で、ひと区切りです。</b>通勤中やお昼休みのすきま時間に。時間がある日は、続けて次の3問も解けます。</p></div>
+      </div>
+      <div class="qa">
+        <div class="say"><img src="img/learner_worry.svg" alt="受験生" width="64" height="64" loading="lazy"><p>続くか分からないのに、お金をかけるのはちょっと…。</p></div>
+        <div class="say guide"><img src="img/guide_point.svg" alt="案内役" width="64" height="64" loading="lazy"><p><b>無料のまま、毎日6問解けます。</b>登録もいりません。レベル判定も解説も記録も無料です。もっと解きたくなったら、その時に考えてください。</p></div>
+      </div>
+    </div>
+    <div class="glad">
+      <img src="img/learner_glad.svg" alt="" width="76" height="76" loading="lazy">
+      <p>どこができていて、どこがまだか。<br>数字で見えるから、分かりやすい。</p>
+    </div>
+    <div class="stores mid">
+      <p class="try-lbl">無料ではじめる<small>登録なし・1日6問まで無料</small></p>
+      <div class="row">
+        <a class="badge live" href="https://apps.apple.com/jp/app/id6812129020" target="_blank" rel="noopener"><img src="../assets/badges/app-store-ja.svg" alt="App Store からダウンロード" width="120" height="44"></a>
+        <a class="badge live" href="https://play.google.com/store/apps/details?id=com.tadimaru.rom" target="_blank" rel="noopener"><img src="../assets/badges/google-play-ja.png" alt="Google Play で手に入れよう" width="148" height="44"></a>
+      </div>
+      <p class="note"><b>iPhone 版・Android 版 配信中</b></p>
     </div>
   </div>
 </section>
@@ -436,6 +466,18 @@
       <p class="eyebrow">スコアとランク</p>
       <h2>いつも、いまの自分に<br>ちょうどいい問題を。</h2>
       <p class="lead">問題には、過去の本試験での出題頻度などをもとに F〜A の6段階のランクを付けています。あなたのスコアもこのランクと連動していて、正解が続けばスコアが上がり、上のランクの問題が出るようになります。</p>
+      <div class="ladder" aria-label="3問解いたあとのスコアの動きの例">
+        <div class="ladder-hd">
+          <b>労基・安衛　3 / 3 問正解</b>
+          <span class="score">スコア <span class="num">2,638</span><span class="plus">+152</span></span>
+        </div>
+        <div class="bands">
+          <span class="band"><i style="--w:100%"></i></span>
+          <span class="band now"><i style="--w:65%;--from:55%"></i></span>
+          <span class="band"></span><span class="band"></span><span class="band"></span><span class="band"></span>
+        </div>
+        <div class="band-lbl"><span>F</span><span class="on">E</span><span>D</span><span>C</span><span>B</span><span>A</span></div>
+      </div>
       <ul class="merits">
         <li><b>伸びしろだけを解ける</b>もう分かっている易しい問題で時間を使わず、歯が立たない難問で手が止まることもありません。限られた時間を、いま伸ばせるところに使えます。</li>
         <li><b>よく出るところから固まる</b>頻出の基本から始まり、力がつくにつれて差がつく論点へ。全範囲をやみくもに回すより、得点につながりやすい順に積み上がります。</li>
@@ -502,6 +544,14 @@
       </div>
     </div>
     <p class="fine">価格は税込。自動更新のサブスクリプションです。期間の満了前に解約されない限り、自動的に更新されます。解約はアプリ内ではできません。iPhone は App Store の設定画面、Android は Google Play の「定期購入」の画面から、次回更新日の24時間前までにお手続きください。</p>
+    <div class="stores mid">
+      <p class="try-lbl">無料ではじめる<small>登録なし・1日6問まで無料</small></p>
+      <div class="row">
+        <a class="badge live" href="https://apps.apple.com/jp/app/id6812129020" target="_blank" rel="noopener"><img src="../assets/badges/app-store-ja.svg" alt="App Store からダウンロード" width="120" height="44"></a>
+        <a class="badge live" href="https://play.google.com/store/apps/details?id=com.tadimaru.rom" target="_blank" rel="noopener"><img src="../assets/badges/google-play-ja.png" alt="Google Play で手に入れよう" width="148" height="44"></a>
+      </div>
+      <p class="note"><b>iPhone 版・Android 版 配信中</b></p>
+    </div>
   </div>
 </section>
 
@@ -524,8 +574,10 @@
     <p class="eyebrow">よくある質問</p>
     <h2>FAQ</h2>
     <div class="faq">
+      <details><summary>無料でどこまで使えますか？</summary><p>1日2セット（6問）まで、毎日解けます。レベル判定、スコアとランク、解説、記録、ニュースは、すべて無料で使えます。期間の制限はありません。</p></details>
+      <details><summary>勉強を始めたばかりでも使えますか？</summary><p>はい。最初のレベル判定では、分からない問題に「分からない」を選べます。判定のあとは、いまの実力に合った難しさの問題から始まり、答えるたびに解説が出ます。</p></details>
       <details><summary>アカウントの登録は必要ですか？</summary><p>必要ありません。インストールしてすぐに始められます。氏名やメールアドレスはお預かりしません。</p></details>
-      <details><summary>このアプリだけで合格できますか？</summary><p>このアプリは、講座やテキストで学んだことを毎日確かめるためのサブ教材です。メインの教材と組み合わせてお使いください。</p></details>
+      <details><summary>このアプリだけで合格できますか？</summary><p>このアプリは、一問一答で知識を確かめて覚えるためのものです。全体を順序立てて学ぶには、テキストや講座とあわせて使うことをおすすめします。試験の合格を保証するものではありません。</p></details>
       <details><summary>一般常識（労一・社一）は入っていますか？</summary><p>はい。v1.2 から、法令をもとにした問題を収録しています。白書・統計の問題は、現在収録していません。</p></details>
       <details><summary>機種変更をしたら、記録は引き継げますか？</summary><p>学習記録は端末の中にだけ保存しているため、機種変更やアプリの削除で失われます。有料プランは、新しい端末で「購入を復元」を押すと戻せます。</p></details>
       <details><summary>スマートフォンの画面でも、読みやすく勉強できますか？</summary><p>設定画面で、文字の大きさを4段階（小・標準・大・特大）から選べます。問題文も解説も、選んだ大きさで表示されます。</p></details>
@@ -542,9 +594,10 @@
 
 <section class="cta" id="get">
   <div class="wrap">
-    <h2>まず、いまの実力を<br>知るところから。</h2>
+    <h2>まずは無料で、<br>3問から。</h2>
     <p>登録なし。インストールしたら、すぐにレベル判定が始まります。最初の1科目は9問ほどで終わります。</p>
     <div class="stores">
+      <p class="try-lbl">無料ではじめる<small>登録なし・1日6問まで無料</small></p>
       <div class="row">
         <a class="badge live" href="https://apps.apple.com/jp/app/id6812129020" target="_blank" rel="noopener"><img src="../assets/badges/app-store-ja.svg" alt="App Store からダウンロード" width="120" height="44"></a>
         <a class="badge live" href="https://play.google.com/store/apps/details?id=com.tadimaru.rom" target="_blank" rel="noopener"><img src="../assets/badges/google-play-ja.png" alt="Google Play で手に入れよう" width="148" height="44"></a>
@@ -566,9 +619,19 @@
   </div>
 </footer>
 
+<div class="dock"><a id="dock-go" href="#get">無料ではじめる<small>登録なし</small></a></div>
+
+<script>
+// スマホの下のボタン：機種に合ったストアへ直接送る（どちらでもなければ、ページ内のボタンへ）
+(function () {
+  var a = document.getElementById('dock-go'), ua = navigator.userAgent;
+  if (/iPhone|iPad|iPod/.test(ua)) { a.href = 'https://apps.apple.com/jp/app/id6812129020'; a.target = '_blank'; a.rel = 'noopener'; }
+  else if (/Android/.test(ua)) { a.href = 'https://play.google.com/store/apps/details?id=com.tadimaru.rom'; a.target = '_blank'; a.rel = 'noopener'; }
+})();
+</script>
 <script>
 // 流入元の印（utm_*）を受け取ったら、このページのストアのボタンへ引き継ぐ（2026-10-11）。
-// このページ自体は何も記録しない（アクセス解析なし）。数えるのはストアの統計：
+// ページの閲覧とストアへのクリックは Google アナリティクスで数える（2026-12-30〜）。ストアの統計にも印を渡す：
 //   Google Play は referrer、App Store は ct（キャンペーン名。pt は App Store Connect の提供元の番号）
 // 印を付けて送ってくるのは、いまはしゃろ勉ニュース（tools/build-news.mjs）だけ
 (function () {
