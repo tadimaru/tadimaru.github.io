@@ -349,9 +349,9 @@ main>*,.cover>*,.grid>*,.side>*,.series-grid>*{min-width:0}
 .side .ad.mini .nm img{width:44px;height:44px;border-radius:11px}
 .mix{display:grid;gap:30px 22px;grid-template-columns:1fr}
 .heads{display:grid;align-content:start;border-top:1px solid var(--line)}
-.heads a{display:grid;gap:2px;padding:13px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
-.heads time{font-family:var(--label);font-size:12px;color:var(--sub);letter-spacing:.06em}
-.heads .t{font-family:var(--serif);font-weight:700;font-size:15.5px;line-height:1.6}
+.heads a{display:flex;gap:12px;align-items:flex-end;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.heads time{flex:none;font-family:var(--label);font-size:12px;color:var(--sub);letter-spacing:.04em;line-height:2;font-variant-numeric:tabular-nums}
+.heads .t{flex:1;min-width:0;font-family:var(--serif);font-weight:700;font-size:15.5px;line-height:1.6;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 .heads a:hover .t{color:var(--rose)}
 @media (min-width:640px){.mix{grid-template-columns:1fr 1fr}.mix .heads{grid-column:1/-1}}
 @media (min-width:1000px){.mix{grid-template-columns:1fr 1fr 1fr;gap:34px 30px}.mix .heads{grid-column:auto}.heads a{padding:11px 0}.heads a:first-child{padding-top:0}.heads{border-top:0}}
@@ -570,7 +570,7 @@ function sideAd(medium) {
 function mixRows(list, categories) {
   const big = list.slice(0, 2), rest = list.slice(2);
   return `<div class="mix">${big.map((a) => card(a, categories)).join('\n')}
-${rest.length ? `<div class="heads">${rest.map((a) => `<a href="${BASE}${a.id}/"><time datetime="${isoDate(a.published_at)}">${fmtDot(a.published_at)}</time><span class="t">${esc(a.title)}</span></a>`).join('')}</div>` : ''}</div>`;
+${rest.length ? `<div class="heads">${rest.map((a) => `<a href="${BASE}${a.id}/"><span class="t">${esc(a.title)}</span><time datetime="${isoDate(a.published_at)}">${fmtDot(a.published_at)}</time></a>`).join('')}</div>` : ''}</div>`;
 }
 
 // ── トップ ──────────────────────────────────

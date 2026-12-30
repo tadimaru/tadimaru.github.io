@@ -116,6 +116,12 @@ section.alt .card{background:#fff}
 .app-hd h3{margin:4px 0 0; font-size:18px; line-height:1.45}
 .app-for{font-size:12.5px; color:var(--ink-dim); margin:0}
 .app > p{margin:0 0 20px; font-size:14.5px; color:var(--ink-dim); line-height:1.85}
+.game{padding:0; overflow:hidden}
+.game-img{width:100%; height:auto; display:block}
+.game-hd{padding:20px 24px 0}
+.game-hd h3{margin:8px 0 0; font-size:18px; line-height:1.45}
+.game > p{margin:10px 24px 20px}
+.game-links{margin-top:auto; padding:16px 24px 22px; border-top:1px dashed var(--line); display:flex; flex-wrap:wrap; gap:8px 20px; font-size:14.5px}
 .stores{display:flex; gap:18px; flex-wrap:wrap; margin-top:auto; padding-top:18px; border-top:1px dashed var(--line)}
 .store{display:flex; flex-direction:column; align-items:center; gap:10px}
 
@@ -240,36 +246,25 @@ footer a{color:#c3d2e2}
     <div class="h2ja">製品</div>
 
     <div class="subhead">PCゲーム</div>
-    <div>
-    <div class="prod">
-      <div class="meta"><span class="badge">発売中</span></div>
-      <div class="body">
-        <h3>バス運転ゲーム-浜之台市営バス編-</h3>
-        <p>架空の港町「浜之台」の市営バスを運転するゲーム。停留所の縁石にぴったり寄せて、扉を開けて、
-           お客さまを乗せて、次の停留所を案内します。路線は3系統の上りと下り、運転できるバスは2台。Steam にて配信中。</p>
-        <p><a href="https://store.steampowered.com/app/5817030/" target="_blank" rel="noopener">Steam のストアページ →</a></p>
+    <div class="apps">
+      <div class="app game">
+        <img class="game-img" src="assets/games/5817030.jpg" alt="バス運転ゲーム-浜之台市営バス編-" width="460" height="215" loading="lazy">
+        <div class="game-hd"><span class="badge">発売中</span><h3>バス運転ゲーム-浜之台市営バス編-</h3></div>
+        <p>架空の港町「浜之台」の市営バスを運転するゲーム。停留所の縁石にぴったり寄せて、扉を開けて、お客さまを乗せて、次の停留所を案内します。路線は3系統の上りと下り、運転できるバスは2台です。</p>
+        <div class="game-links"><a href="https://store.steampowered.com/app/5817030/" target="_blank" rel="noopener">Steam で見る →</a></div>
       </div>
-    </div>
-
-    <div class="prod">
-      <div class="meta"><span class="badge">発売中</span></div>
-      <div class="body">
-        <h3>運行管理シミュレーター</h3>
-        <p>ダイヤの乱れに向き合いながら、指令席から列車の運行をさばく運行管理シミュレーター。
-           信号や進路を操作し、遅れをどう回復させるかを考えるゲームです。Steam にて配信中。</p>
-        <p><a href="https://tadimaru.github.io/steam-support/" target="_blank" rel="noopener">遊び方ガイド・サポート →</a></p>
+      <div class="app game">
+        <img class="game-img" src="assets/games/4282480.jpg" alt="運行管理シミュレーター" width="460" height="215" loading="lazy">
+        <div class="game-hd"><span class="badge">発売中</span><h3>運行管理シミュレーター</h3></div>
+        <p>ダイヤの乱れに向き合いながら、指令席から列車の運行をさばく運行管理シミュレーター。信号や進路を操作し、遅れをどう回復させるかを考えるゲームです。</p>
+        <div class="game-links"><a href="https://store.steampowered.com/app/4282480/" target="_blank" rel="noopener">Steam で見る →</a><a href="https://tadimaru.github.io/steam-support/" target="_blank" rel="noopener">遊び方ガイド・サポート →</a></div>
       </div>
-    </div>
-
-    <div class="prod">
-      <div class="meta"><span class="badge">発売中</span></div>
-      <div class="body">
-        <h3>鉄道運行管理シミュレーターPro</h3>
-        <p>より本格的な運行管理をめざした上位シリーズ。複数路線・多数の列車を同時に扱い、
-           自分でダイヤを組み立てて運行させることができます。Steam にて配信中。</p>
-        <p><a href="https://tadimaru.github.io/pro-support/" target="_blank" rel="noopener">遊び方ガイド・サポート →</a></p>
+      <div class="app game">
+        <img class="game-img" src="assets/games/4932180.jpg" alt="鉄道運行管理シミュレーターPro" width="460" height="215" loading="lazy">
+        <div class="game-hd"><span class="badge">発売中</span><h3>鉄道運行管理シミュレーターPro</h3></div>
+        <p>より本格的な運行管理をめざした上位シリーズ。複数路線・多数の列車を同時に扱い、自分でダイヤを組み立てて運行させることができます。</p>
+        <div class="game-links"><a href="https://store.steampowered.com/app/4932180/" target="_blank" rel="noopener">Steam で見る →</a><a href="https://tadimaru.github.io/pro-support/" target="_blank" rel="noopener">遊び方ガイド・サポート →</a></div>
       </div>
-    </div>
     </div>
 
     <div class="subhead">スマートフォンアプリ</div>
@@ -411,7 +406,7 @@ footer a{color:#c3d2e2}
 <script src="assets/js/qrcode.js"></script>
 <script>
 // data-url が入っているストアだけ、リンクとQRコードを有効にする
-document.querySelectorAll('.app').forEach(function (app) {
+document.querySelectorAll('.app:not(.game)').forEach(function (app) {
   var released = false;
   app.querySelectorAll('.store').forEach(function (store) {
     var url = store.getAttribute('data-url');
