@@ -7,6 +7,22 @@
   <language>ja</language>
   <atom:link href="https://tadimaru.com/sharoben-news/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>障害者の実雇用率は2.47％：達成企業は47.3％（2026年6月1日時点、法定2.5％で判定）</title>
+    <link>https://tadimaru.com/sharoben-news/157/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/157/</guid>
+    <pubDate>Tue, 29 Dec 2026 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>2026年6月1日時点の集計で、民間企業の障害者の実雇用率は2.47％、法定雇用率を達成した企業の割合は47.3％（当時の法定雇用率2.5％で判定）でした。厚生労働省が2026年12月18日に公表した「令和8年 障害者雇用状況の集計結果」から、人事・労務の担当者が押さえたい数字を整理します。対象は、常用労働者が40.0人以上の民間企業です。実雇用率は、計算の対象となる労働者数に対する、障害者の数…</description>
+  </item>
+  <item>
+    <title>年休は1時間単位でも取れる？ 時間単位年休は年5日まで</title>
+    <link>https://tadimaru.com/sharoben-news/158/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/158/</guid>
+    <pubDate>Tue, 29 Dec 2026 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>職場に時間単位の年次有給休暇（年休）を認める労使協定があれば、対象の人は年休を時間単位でも取れます。1時間ごとか、2時間などのまとまりかは協定で決まります。ただし、時間単位で取れるのは、前年度からの繰越し分を含めて年5日分までです。この記事では、導入の条件と「年5日の取得義務」との関係を整理します。年休は1日単位で取るのが原則です。時間単位にするには、書面による協定（労使協定）が必要です。会社が…</description>
+  </item>
+  <item>
     <title>夜勤の仮眠時間は労働時間？ 大星ビル管理事件</title>
     <link>https://tadimaru.com/sharoben-news/155/</link>
     <guid isPermaLink="true">https://tadimaru.com/sharoben-news/155/</guid>
@@ -229,22 +245,6 @@
     <pubDate>Mon, 14 Dec 2026 22:00:00 GMT</pubDate>
     <category>人事制度</category>
     <description>厚生労働省が2026年12月8日に公表した「毎月勤労統計調査」の10月分結果速報から、名目賃金・実質賃金・労働時間の動きを、9月分の確報と比べながら整理します。現金給与総額は3.6％増、実質賃金（消費者物価指数の「持家の帰属家賃を除く総合」で実質化）は0.9％増でした。10月分は確報ではなく「速報」です。厚生労働省は「速報値は、確報で改訂される場合があります」としており、10月分の確報は2026…</description>
-  </item>
-  <item>
-    <title>固定残業代（みなし残業）が認められる条件：通常の賃金と分けられるか</title>
-    <link>https://tadimaru.com/sharoben-news/127/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/127/</guid>
-    <pubDate>Sun, 13 Dec 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>固定残業代（みなし残業代）で「割増賃金を払った」と認められる条件を、最高裁判決と厚生労働省の資料から整理します。「通常の賃金と分けられるか」の考え方と、求人での書き方を確認します。労働基準法第37条には、「固定残業代」という言葉は出てきません。厚生労働省のQ&amp;Aは、固定残業代を「一定時間分までの時間外労働、休日労働及び深夜業に対する割増賃金として定額で支払われる賃金」とし、「定額残業手当」「みな…</description>
-  </item>
-  <item>
-    <title>予習と復習、どちらかなら復習 オンライン授業だった筆者と、休んだ回を次までに取り戻す方法</title>
-    <link>https://tadimaru.com/sharoben-news/128/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/128/</guid>
-    <pubDate>Sun, 13 Dec 2026 22:00:00 GMT</pubDate>
-    <category>学習</category>
-    <description>予備校の授業は、予習と復習のどちらを優先するか。授業を休んだら、どう取り戻すか。この記事では、オンライン授業で学んだ筆者の経験から、授業の使い方、分からないときの聞き方、休んだ回を次の回までに取り戻す手順を書きます。あくまで筆者の個人的な経験と考えです。筆者が受けた授業は、コロナの時期でもあり、オンライン授業でした。通学で授業を受ける人は、休むと大変です。ただ、いまは通学でも配信を見られるケース…</description>
   </item>
 </channel>
 </rss>
