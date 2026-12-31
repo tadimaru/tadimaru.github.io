@@ -7,6 +7,22 @@
   <language>ja</language>
   <atom:link href="https://tadimaru.com/sharoben-news/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>安衛法はどう勉強した？ 苦手だった筆者の進め方と、会社の衛生委員会とのつながり</title>
+    <link>https://tadimaru.com/sharoben-news/159/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/159/</guid>
+    <pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
+    <category>学習</category>
+    <description>労働安全衛生法（安衛法）は、筆者にとってどちらかというと苦手な分野でした。この記事では、どう勉強を進めたか、会社の衛生委員会などの経験とどうつながったかを書きます。あくまで筆者個人の経験と考えです。安衛法は、難しかったです。そもそもイメージが湧きませんでした。クレーンを運転したことはなく、「玉掛け」という言葉もまったく知りませんでした。現場仕事の経験は、飲食店くらいです。そのため、深夜業の話など…</description>
+  </item>
+  <item>
+    <title>個人事業者の事故、1月から注文者などが監督署へ報告（安衛法の改正）</title>
+    <link>https://tadimaru.com/sharoben-news/160/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/160/</guid>
+    <pubDate>Wed, 30 Dec 2026 22:00:00 GMT</pubDate>
+    <category>法改正</category>
+    <description>2027年1月1日から、個人事業者などの仕事中の事故にも、労働基準監督署（監督署）への報告義務ができます。原則として対象になるのは、労働者と同じ場所で作業していて、仕事が原因で死亡するか4日以上休業した場合です。個人事業者が被災したときに監督署へ報告するのは、本人ではなく仕事を頼んだ注文者などです。人事・労務の担当者向けに、自社がいつ報告する側になるのかを整理します。この報告は、労働安全衛生法と…</description>
+  </item>
+  <item>
     <title>障害者の実雇用率は2.47％：達成企業は47.3％（2026年6月1日時点、法定2.5％で判定）</title>
     <link>https://tadimaru.com/sharoben-news/157/</link>
     <guid isPermaLink="true">https://tadimaru.com/sharoben-news/157/</guid>
@@ -229,22 +245,6 @@
     <pubDate>Tue, 15 Dec 2026 22:00:00 GMT</pubDate>
     <category>学習</category>
     <description>仕事を休むときや仕事を離れたときの給付は、健康保険・労災保険・雇用保険のそれぞれにあり、名前も似ています。この記事では、傷病手当金・休業補償給付・基本手当の3つを中心に、場面・待期・額の違いを整理し、取り違えにくくする区別のしかたを紹介します。健康保険の傷病手当金と雇用保険の傷病手当は、別の給付です。待期は、給付が始まるまでの数日間です。傷病手当金の待期も、労災の最初の3日間も「3日」ですが、意…</description>
-  </item>
-  <item>
-    <title>使わなかった年休は繰り越せる？ 年休の時効は2年、賃金とは別</title>
-    <link>https://tadimaru.com/sharoben-news/129/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/129/</guid>
-    <pubDate>Mon, 14 Dec 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>使わなかった年次有給休暇（年休）は、前年度の分に限って翌年度に繰り越せます。年休の請求権の時効は2年で、賃金の時効（法律上は5年、当分の間は3年）とは別です。人事・労務の担当者向けに、その違いと、繰越分と「年5日」の関係を整理します。労働基準法第39条は年休の付与を定めていますが、「繰り越す」という言葉は出てきません。繰越しは、時効（一定期間、権利を使わないと消える仕組み）の規定から導かれる扱い…</description>
-  </item>
-  <item>
-    <title>毎月勤労統計 10月分速報：現金給与総額3.6％増、実質賃金は0.9％増</title>
-    <link>https://tadimaru.com/sharoben-news/130/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/130/</guid>
-    <pubDate>Mon, 14 Dec 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>厚生労働省が2026年12月8日に公表した「毎月勤労統計調査」の10月分結果速報から、名目賃金・実質賃金・労働時間の動きを、9月分の確報と比べながら整理します。現金給与総額は3.6％増、実質賃金（消費者物価指数の「持家の帰属家賃を除く総合」で実質化）は0.9％増でした。10月分は確報ではなく「速報」です。厚生労働省は「速報値は、確報で改訂される場合があります」としており、10月分の確報は2026…</description>
   </item>
 </channel>
 </rss>
