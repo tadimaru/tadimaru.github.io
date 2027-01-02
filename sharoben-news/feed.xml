@@ -7,6 +7,22 @@
   <language>ja</language>
   <atom:link href="https://tadimaru.com/sharoben-news/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>消費者物価指数（2026年11月分）：総合は2.5％上昇、エネルギーは上昇幅が7.7％に拡大</title>
+    <link>https://tadimaru.com/sharoben-news/163/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/163/</guid>
+    <pubDate>Fri, 01 Jan 2027 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>総務省統計局が2026年12月18日に公表した消費者物価指数（全国）の11月分は、総合が前年同月比2.5％の上昇でした。人事・労務の担当者に関わる点として、「生鮮食品を除く総合」（2.6％）が総合を上回り、実質賃金の計算に使われる「持家の帰属家賃を除く総合」は2.9％でした。主要3指標の動きと、10月からの変化、実質賃金とのつながりを整理します。消費者物価指数（CPI）は、家計が買う商品やサービ…</description>
+  </item>
+  <item>
+    <title>社労士が「不正のやり方」を教えたら？ 不正行為の指示等の禁止と懲戒</title>
+    <link>https://tadimaru.com/sharoben-news/164/</link>
+    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/164/</guid>
+    <pubDate>Fri, 01 Jan 2027 22:00:00 GMT</pubDate>
+    <category>人事制度</category>
+    <description>社労士が「不正のやり方」を教えることは、社会保険労務士法（社労士法）で禁じられています。違反すれば刑事罰があり、厚生労働大臣による懲戒の対象にもなります。この記事では、禁止される行為と罰則、懲戒の3種類と公表の仕組みを、条文と厚生労働省の資料で整理します。いけません。自分から指示する場合だけでなく、不正の相談に応じることも禁止に含まれます。第15条（不正行為の指示等の禁止）で、指示や相談が禁じら…</description>
+  </item>
+  <item>
     <title>有効求人倍率1.20倍・失業率2.5％、どちらも前月から上昇（2026年11月分）</title>
     <link>https://tadimaru.com/sharoben-news/161/</link>
     <guid isPermaLink="true">https://tadimaru.com/sharoben-news/161/</guid>
@@ -229,22 +245,6 @@
     <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
     <category>学習</category>
     <description>科目ごとの基準点（いわゆる足切り）を、勉強の中でどう意識するか。この記事では、筆者の経験をもとに、基準点を避ける難しさ、模試で気づいた苦手、苦手を埋めるか得意を伸ばすかの考えを書きます。あくまで筆者の個人的な経験と考えです。筆者は、科目ごとの基準点を意識はしていました。ただ、基準点割れを避けるのは、かなり難しいと感じています。問題数が少ない科目は、どうしても運の要素が入ってきます。残念ながら、こ…</description>
-  </item>
-  <item>
-    <title>年末年始の帰省中のけがは通勤災害？ 単身赴任の「住居間の移動」を3つの点で整理</title>
-    <link>https://tadimaru.com/sharoben-news/133/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/133/</guid>
-    <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
-    <category>人事制度</category>
-    <description>年末年始の帰省中のけがが通勤災害になるかは、「帰省」というだけでは決まりません。対象になりうるのは、転任でやむを得ず家族と別居した労働者の、就業の前後の帰省です。労働者災害補償保険法（労災保険法）が通勤に加えている「住居間の移動」の要件を、条文と通達（法律の運用を示す行政の通知）から整理します。労災保険法第7条第2項は、通勤を、就業に関し、条文が挙げる移動を合理的な経路と方法で行うことと定めてい…</description>
-  </item>
-  <item>
-    <title>1月から3月の勉強 初めての人と2回目以降で目標が変わる、筆者の考える3か月の使い方</title>
-    <link>https://tadimaru.com/sharoben-news/134/</link>
-    <guid isPermaLink="true">https://tadimaru.com/sharoben-news/134/</guid>
-    <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
-    <category>学習</category>
-    <description>年が明けてからの1月から3月を、受験生はどう過ごすか。この記事では、筆者の経験と考えをもとに、年明けの気持ちの切り替え、3月までの目標の置き方、仕事が忙しいときの両立、だれてしまったときの立て直し方を書きます。あくまで筆者の個人的な考えです。年末年始に1年を振り返り、新年の計画や目標を立てる人は多いと思います。初めて受験する人も、昨年残念な結果だった人も、同じでしょう。筆者も、年が明けると勉強の…</description>
   </item>
 </channel>
 </rss>
